@@ -1,0 +1,38 @@
+# RM 2005 (7th International Symposium on Representations and Methodology of Future Computing Technologies, "ReedMuller 2005")
+# source: https://www.lsi-cad.com/RM/RM2005_pro.html (fetched 2026-12-02)
+# September 5-6, 2005, Tokyo, Japan (place from https://www.lsi-cad.com/RM/RM_history.html). Preliminary programme.
+# GAP: the session chairs are "T.B.D." (to be decided) on the page.
+# Names printed in capitals are written in the usual way (Hiroshi IMAI -> Hiroshi Imai).
+# Page typos: "Dmirti Maslov" -> Dmitri; "Hazur Rahaman" -> Hafizur (as in RM 2001); "\oplus OBDDs" -> "⊕-OBDDs".
+@session Session 1: Invited talk 1 |
+@invited Current Trends of Quantum Computing | Hiroshi Imai
+@session Session 2 |
+Improving Template Matching for Minimizing Reversible Toffoli Cascades | Nathan Scott; Gerhard W. Dueck; Dmitri Maslov
+Quantum Ordered Binary Decision Diagrams with Repeated Tests | Matthias Homeister; Stephan Waack
+Quantum Realization of Ternary Parallel Adder/Subtractor with Look-Ahead Carry | Mozammel H. A. Khan; Marek A. Perkowski
+Quantum Realization of Ternary Encoder and Decoder | Mozammel H. A. Khan; Marek A. Perkowski
+@session Session 3 |
+Splitting Versus Unfolding | Mohammad GhasemZadeh; Christoph Meinel
+Parallelized Implementation of Reachability Analysis Using Partitioned-ROBDDs on PC-cluster | Yoshihisa Kojima; Kenshu Seto; Satoshi Komatsu; Masahiro Fujita
+Test Set Generation and Fault Localization Software for Reversible Circuits | Dean Pierce; Jacob Biamonte; Marek Perkowski
+@session Session 4 |
+A Graph-Based Representation for Analyzing Fast Addition Algorithms | Naofumi Homma; Takafumi Aoki; Tatsuo Higuchi
+A New Reversible TSG Gate and Its Application For Designing Efficient Adder Circuits | Himanshu Thapliyal; M.B Srinivas
+LUT Cascades and Emulators for Realization of Logic Functions | Tsutomu Sasao; Yukihiko Iguchi; Munehiro Matsuura
+@session Session 5: Invited talk 2 |
+@invited Molecular Computation Using Hairpins and Secondary Structures of DNA | Masami Hagiya
+@session Session 6 |
+Evolutionary Algorithm Based Synthesis of Multi-output Ternary Reversible Circuits Using Quantum Cascades | Md. Mujibur Rahman Khan; Mozammel H. A. Khan; Md. Mostofa Akbar
+Reed-Muller Spectra Based Synthesis of Reversible Circuits Using a Quantum Cost Metric | Dmitri Maslov; D. Michael Miller
+On Realization of 3-qubit Reversible Circuits with the minimum number of non-linear gates | Guowu Yang; Xiaoyu Song; William N. N. Hung; Marek Perkowski
+Minimal Universal Library for n x n Reversible Circuits | Guowu Yang; Xiaoyu Song; Marek A. Perkowski; William N. N. Hung
+@session Session 7 |
+ATPG for Reversible Circuits using Technology-Related Fault Models | Jeff S. Allen; Jacob D. Biamonte; Marek A. Perkowski
+Discrete Function KL Spectrum Computation over Symmetry Groups of Arbitrary Size | Lun Li; Mitchell A. Thornton
+Synthesis of Ternary Quantum Logic Circuits by Decomposition | Faisal Shah Khan; Marek M. Perkowski
+@session Session 8 |
+On approximation by ⊕-OBDDs | Henrik Brosenne; Carsten Damm; Matthias Homeister; Stephan Waack
+Quantum Circuit Layout | Vijaya S. Shivgand; Akashdeep Aulakh; Marek Perkowski
+Double Fixed-Polarity Reed-Muller (DFPRM) Design with universal test set of lower length | Hafizur Rahaman; Debesh K. Das
+@session Poster Session |
+Word-Level Expressions with Matrix-Valued Coefficients for the Representation of Discrete Functions | Radomir S. Stankovic; Jaakko Astola; Claudio Moraga

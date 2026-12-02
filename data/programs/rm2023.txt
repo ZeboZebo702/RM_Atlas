@@ -1,0 +1,19 @@
+# RM 2023 (Reed-Muller 2023, after ISMVL 2023, hybrid)
+# source: https://www.lsi-cad.com/RM/RM2023.pdf (programme updated May 1, 2023; fetched 2026-12-02);
+#   committee from https://www.lsi-cad.com/RM/RM2023.html
+# May 24, 2023, Matsue, Japan. General chair Tsutomu Sasao, programme chair Michael Miller,
+# publicity chair Mitchell A. Thornton, local chair Shinobu Nagayama.
+# PDF text: special hyphens written as "-"; the ligature in "calculaƟon" written "calculation".
+@session Session 1 | T. Sasao
+A Side-Channel Attack on CRYSTALS-Kyber Using Single Ciphertext per Module Rank | Ruize Wang; Elena Dubrova
+Polynomial Formal Verification of Adder Circuits Using Answer Set Programming | Mohamed Nadeem; Jan Kleinekathöfer; Rolf Drechsler
+Polynomial Formal Verification of KFDD Circuits | Martha Schnieber; Rolf Drechsler
+Enumeration of Symmetric Boolean Functions by Sensitivity | Jon Butler; Tsutomu Sasao; Shinobu Nagayama
+@session Session 2 | M. Miller
+Area Minimization Using Decision Diagrams Without Constructing Them | Kristina Cherevko; Alan Mishchenko
+A Note on the Haar Spectra of Bent Functions | Radomir Stankovic; Milena Stankovic; Claudio Moraga; Jaakko Astola
+On a case of Family Resemblance of Reed-Muller and Reed-Muller-Fourier Transforms | Claudio Moraga; Radomir Stankovic; Milena Stankovic
+X (mod 2^k − 1) calculation based on Reed-Muller expansions of symmetric Boolean functions | Danila Gorodecky
+@session Session 3 | Mitchell Thornton
+Circuit Division based on the Orientation of CNOT Gates for NNA-Compliant Circuit Synthesis by Steiner-Gauss Elimination | Huan Yu; Zhengton Han; Zanhe Qi; Shigeru Yamashita
+A Study of Extending Transformation-based Synthesis to Incompletely-specified Functions | D. Michael Miller; Mitchell A. Thornton

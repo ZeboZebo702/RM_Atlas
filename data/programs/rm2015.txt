@@ -1,0 +1,12 @@
+# RM 2015 (Reed-Muller 2015 Workshop)
+# source: https://www.lsi-cad.com/RM/RM2015_pro.html (fetched 2026-12-02)
+# May 21, 2015, Waterloo, Ontario, Canada (the history page writes "Walterloo").
+# GAP: the page has no sessions and no chairs; an informal "Open Session" of work in progress has no titles.
+# Page typo: "Radomir S. Stankovic'" -> Stanković.
+@invited The Boolean Differential Calculus - a Compact Introduction and Selected Applications | Bernd Steinbach
+Self-Inverse Functions and Palindromic Circuits | Mathias Soeken; Michael Kirkedal Thomsen; Gerhard W. Dueck; D. Michael Miller
+On the Sizes of Reduced Covering Tables for Incompletely Specified Index Generation Functions | Tsutomu Sasao
+Contributions of Yasuo Komamiya to Switching Theory | Radomir S. Stanković; Tsutomu Sasao; Jaakko T. Astola
+@invited Generalized Equivalence Checking Problems for Reverse Engineering | Mathias Soeken
+Vectorial Bi-Decompositions of Logic Functions | Bernd Steinbach
+Quo Vadis, Reversible Circuit Design? Towards Scaling Design and Synthesis of Reversible Circuits | Eleonora Schoenborn; Robert Wille; Rolf Drechsler

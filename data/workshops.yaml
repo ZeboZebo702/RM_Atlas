@@ -1,0 +1,33 @@
+# All Reed-Muller Workshops (RM).
+#
+# n        number of the workshop
+# year     year it took place
+# dates    dates as the programme or the record gives them ("" = not known yet)
+# place    city and country
+# web      the workshop's programme or web page
+# program  the file in data/programs/ with its programme ("" = no programme found yet)
+# checked  true when dates and place were read on the workshop's own programme or record
+#
+# The workshop started in 1993 as the IFIP WG 10.5 Workshop on Applications of the Reed-Muller
+# Expansion in Circuit Design; in 2003 and 2005 it was called the International Symposium on
+# Representations and Methodology of Future Computing Technology(ies). Since 2009 it is held next to
+# the IEEE International Symposium on Multiple-Valued Logic (ISMVL). Tsutomu Sasao keeps the history
+# of all workshops, with programmes and records, at https://www.lsi-cad.com/RM/RM_history.html.
+
+- {n: 1,  year: 1993, dates: "September 16-17, 1993", place: "Hamburg, Germany", web: "https://www.lsi-cad.com/RM/RM1993_pro.html", program: rm1993.txt, checked: true}
+- {n: 2,  year: 1995, dates: "August 27-29, 1995", place: "Chiba, Japan", web: "https://www.lsi-cad.com/RM/RM1995_pro.html", program: rm1995.txt, checked: true}
+- {n: 3,  year: 1997, dates: "September 19-20, 1997", place: "Oxford, UK", web: "https://www.lsi-cad.com/RM/RM1997_pro.html", program: rm1997.txt, checked: true}
+- {n: 4,  year: 1999, dates: "August 20-21, 1999", place: "Victoria, Canada", web: "https://www.lsi-cad.com/RM/RM1999_pro.html", program: rm1999.txt, checked: true}
+- {n: 5,  year: 2001, dates: "August 10-11, 2001", place: "Starkville, MS, USA", web: "https://www.lsi-cad.com/RM/RM2001_pro.html", program: rm2001.txt, checked: true}
+- {n: 6,  year: 2003, dates: "March 10-11, 2003", place: "Trier, Germany", web: "https://www.lsi-cad.com/RM/RM2003_pro.html", program: rm2003.txt, checked: true}
+- {n: 7,  year: 2005, dates: "September 5-6, 2005", place: "Tokyo, Japan", web: "https://www.lsi-cad.com/RM/RM2005_pro.html", program: rm2005.txt, checked: true}
+- {n: 8,  year: 2007, dates: "May 16, 2007", place: "Oslo, Norway", web: "https://www.lsi-cad.com/RM/RM2007_pro.html", program: rm2007.txt, checked: true}
+- {n: 9,  year: 2009, dates: "May 23-24, 2009", place: "Naha, Okinawa, Japan", web: "https://www.lsi-cad.com/RM/RM2009_pro.html", program: rm2009.txt, checked: true}
+- {n: 10, year: 2011, dates: "May 25-26, 2011", place: "Tuusula, Finland", web: "https://www.lsi-cad.com/RM/RM2011_pro.html", program: rm2011.txt, checked: true}
+- {n: 11, year: 2013, dates: "May 24-25, 2013", place: "Toyama, Japan", web: "https://www.lsi-cad.com/RM/RM2013_pro.pdf", program: rm2013.txt, checked: true}
+- {n: 12, year: 2015, dates: "May 21, 2015", place: "Waterloo, Canada", web: "https://www.lsi-cad.com/RM/RM2015_pro.html", program: rm2015.txt, checked: true}
+- {n: 13, year: 2017, dates: "May 24-25, 2017", place: "Novi Sad, Serbia", web: "https://www.lsi-cad.com/RM/RM2017.pdf", program: rm2017.txt, checked: true}
+- {n: 14, year: 2019, dates: "May 24, 2019", place: "Fredericton, Canada", web: "https://www.lsi-cad.com/RM/RM2019_pro.pdf", program: rm2019.txt, checked: true}
+- {n: 15, year: 2021, dates: "May 28, 2021", place: "Online", web: "https://www.lsi-cad.com/RM/RM2021.html", program: rm2021.txt, checked: true}
+- {n: 16, year: 2023, dates: "May 24, 2023", place: "Matsue, Japan (hybrid)", web: "https://www.lsi-cad.com/RM/RM2023.html", program: rm2023.txt, checked: true}
+- {n: 17, year: 2025, dates: "June 4, 2025", place: "Montreal, Canada", web: "https://www.lsi-cad.com/RM/RM2025_pro.pdf", program: rm2025.txt, checked: true}

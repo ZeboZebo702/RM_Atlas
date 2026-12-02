@@ -1,0 +1,13 @@
+# RM 2025 (Reed-Muller 2025: A Workshop on Function Representations and their Application, before ISMVL 2025)
+# source: https://www.lsi-cad.com/RM/RM2025_pro.pdf (fetched 2026-12-02); committee from https://www.lsi-cad.com/RM/RM2025_CFP.pdf
+# June 4, 2025, McGill University, Montreal, Canada. Workshop chair D. Michael Miller, programme chair Mitchell A. Thornton.
+# Page typo: "Jaako Astola" -> Jaakko. "Prof. Zeljko Zilic" written without "Prof.".
+@session Session 1: Discrete Functions and Decision Diagrams | Shinobu Nagayama
+On Ternary Rotation Symmetric Bent Functions | Claudio Moraga; Milena Stanković; Radomir Stanković
+Haar Spectra of Binary Bent Functions | Radomir Stanković; Milena Stanković; Claudio Moraga; Jaakko Astola
+A Novel Minimization Method for Sentential Decision Diagrams | Joseph Clark; Himanshu Thapliyal
+@session Invited Address | Mitchell Thornton
+@invited Imprecise Computing, Machine Learning, and Cyber-Physical Systems | Zeljko Zilic
+@session Session 2: Statistical and Spectral Approaches | Claudio Moraga
+Granger-inspired Test for Randomness in Bitstreams | Joshua Sylvester; Micah Thornton; Jessie Henderson; Mitchell Thornton; Eric Larson
+Ordinal Pareto Seasonality in Walsh Coefficients | Sonja Nafziger; Micah Thornton

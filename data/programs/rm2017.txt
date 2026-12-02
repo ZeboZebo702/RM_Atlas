@@ -1,0 +1,26 @@
+# RM 2017 (Reed-Muller Workshop 2017, with the 47th IEEE ISMVL)
+# source: https://www.lsi-cad.com/RM/RM2017.pdf (table of contents of the workshop record; fetched 2026-12-02)
+# May 24-25, 2017, Novi Sad, Serbia. Workshop chair Radomir S. Stanković, programme chair D. Michael Miller.
+# The history page links the 2019 programme for 2017 by mistake, so the record is used.
+# GAP: the record names no session chairs. In one title a sign between "n" and "5" was lost
+# in the PDF text; it is written "n ≤ 5" and still to be checked.
+@session Invited talk |
+@invited Energy-Efficient Cryptographic Primitives | Elena Dubrova
+@session Session 1 |
+Compact XOR-Bi-Decomposition for Generalized Lattices of Boolean Functions | Bernd Steinbach; Christian Posthoff
+Enumeration and Coding Methods for a Class of Permutations and Reversible Logic Gates | Costas Karanikas; Nikolaos Atreas
+On the Computation of Reed-Muller Spectra for Cryptography and Switching Theory Applications | Mitchell A. Thornton; D. Michael Miller
+@session Session 2 |
+Subsets of Boolean Bent Functions in the Spectral Reed-Muller Domain | Miloš Radmanović; Radomir Stanković
+Boolean Function Classification with δ-swaps | Mathias Soeken; Ina Kodrasi; Giovanni De Micheli
+An Improved Walsh Spectral Classification of Boolean Functions for n ≤ 5 | Milena Stanković; Claudio Moraga; Radomir S. Stanković
+@session Session 3 |
+Fundamental Symmetric Boolean Functions and Reed-Muller Spectra | Claudio Moraga
+BDD and FDD Size Optimization by a Genetic Algorithm | Suzana Stojković; Darko Veličković; Claudio Moraga
+Cycle Structures of the Reversible Hidden Weighted Bit Function | Krzysztof Podlaski
+@session Session 4 |
+Optimal Multiple-Control Toffoli Circuits of Reversible Adder-Subtractors and Reduced Quantum Gate Realization | Md. Belayet Ali; Takashi Hirayama; Katsuhisa Yamanaka; Yasuaki Nishitani
+An Analytic Sifting Approach to Optimization of LNN Reversible Circuits | Martin Lukac; Pawel Kerntopf; Michitaka Kameyama
+@session Plenary Session: Reed-Muller - Past, Present and Future |
+Early Work in Switching Theory and Logic Design of the Gavrilov School in the Former Soviet Union | Anatoly A. Shalyto; Radomir S. Stanković; Jaakko T. Astola; Alexander V. Strukov
+A Selected Bibliography on Reed-Muller Representations and Related Topics | Radomir S. Stanković; Dragan Janković

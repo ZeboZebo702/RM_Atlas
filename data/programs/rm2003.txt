@@ -1,0 +1,37 @@
+# RM 2003 (6th International Symposium on Representations and Methodology of Future Computing Technology)
+# source: https://www.lsi-cad.com/RM/RM2003_pro.html (fetched 2026-12-02)
+# March 10-11, 2003, Trier, Germany. The page is the preliminary programme, updated 18 March 2003.
+# GAP: the page names no session chairs.
+# The page says two Session 4 posters were not presented (absent authors): Pottosin et al. and
+# A. Al-Rabadi "Reversible Logic Synthesis ...". They are kept, as they are in the programme.
+@session Session 1 |
+ON SNF Optimization: A functional Comparison of Methods | B. Steinbach; V. Yanchurin; M. Lukac
+Towards a General Novel Exact ESOP Minimization Methodology | S. Stergios; G. Papakonstantinou
+An Algorithm for Optimal Presentation of a Partial Boolean Function as a MOD2 sum of products | G. R. Pogosyan; I. G. Rosenberg
+@session Session 2 |
+Application of Group Theory to Optimization Problems in Logic Design | R. S. Stankovic; J. Astola
+Logic Synthesis with Cascades of New Reversible Gate Families | M.H.A. Khan; M. A. Perkowski
+Spectral Techniques for Reversible Logic Synthesis | M. Miller; G. Dueck
+@session Session 3 |
+BDDs, Horn Clauses and Resolution | M. Ghasemzadeh; C. Meinel
+Minimizing AND-EXOR Expressions of Some Benchmark Functions | T. Hirayama; T. Sato; Y. Nishitani
+Construction of Compact Word-Level Representations of Multiple-output Switching Functions by Wavelet Packets | R. S. Stankovic; K. Egiazarian; M. Stankovic; J. Astola
+Fault Diagnosis for RAMS using WALSH Spectrum | A. Iseno; Y. Iguchi; T. Sasao
+@session Session 4 (Posters) |
+Multiplex Decomposition of Boolean Function of its Section Expansion | Y. Pottosin; E. Shestakov; V. Tomashev
+Computing with Cellular Automata | I. Jaganjac
+Reversible Logic Synthesis Using Iterativ Symmetry Indices Decomposition | A. Al-Rabadi
+Emulating XOR-BDDs with Conjunction Equivalence Diagrams | G. Fyffe
+@session Session 5 |
+Totally Self-checking 1-out-of-n Checker with Applocation to Fault Tolerant Design | J. Mathew; E. Dubrova
+Well-Structured Graph-Driven Parity-FBBDs | M. Homeister
+Variable Reordering von Parity-OBDDs | Ch. Meinel; H. Sack
+@session Session 6 |
+Multi-Output ESOP Synthesis with Cascades of New Reversible Gate Family | M. H.A. Khan; M. A. Perkowski
+Reversible Function Synthesis with Minimum Garbage Outputs | G. Dueck; D. Maslov
+Garbage in Reversible Designs of Multiple Output Functions | D. Maslov; G. Dueck
+@session Session 7/8 |
+New Multiple-Valued Quantum Logic Circuits | A. Al-Rabadi
+Binary Decision Diagrams based on Single and Multiple Generalized Shannon Expansions | P. Kerntopf
+Majority-Based Reversible Logic Gate | G. Yang; W.N.N. Hung; X. Song; M. A. Perkowski
+A Hierarchical Approach to Computer Aided Design of Quantum Circuits | M. Perkowski; M. Lukac; M. Pivtoraiko; P. Kerntopf; M. Folgheraiter

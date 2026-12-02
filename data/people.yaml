@@ -1,0 +1,46 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+#
+# The build already joins spellings of one name ("R. Drechsler" = "Rolf Drechsler")
+# when there is only one way to do it. Here we write what the build cannot know.
+#
+# same:      these spellings are ONE person
+# different: these spellings are DIFFERENT people (the build must not join them)
+# info:      extra facts for one person (dblp page, ORCID, affiliations, display name)
+#
+# ids are "name:" + the folded name, as in data/authors.csv ("Görschwin Fey" -> name:gorschwin-fey).
+# confidence: high / medium / low.  evidence: what we checked, in one line.
+
+same:
+  - ids: [name:marek-a-perkowski, name:marek-perkowski, name:marek-m-perkowski, name:m-perkowski]
+    confidence: high
+    evidence: "Portland State University; AND-EXOR, ESOP, lattice and reversible-circuit papers at every RM from 1993 to 2013, with the same students; 'Marek M.' (2005) is a misprint"
+  - ids: [name:mitchell-a-thornton, name:mitch-thornton, name:m-a-thornton, name:m-thornton]
+    confidence: high
+    evidence: "spectral methods and decision diagrams (QMDD) from 1993 to 2025; host of RM 2001 at Mississippi State, chair of RM 2019; 'M. Thornton' 2013 writes with T. Manikas of SMU, as Mitchell A. Thornton does"
+  - ids: [name:d-michael-miller, name:michael-miller, name:m-miller]
+    confidence: high
+    evidence: "University of Victoria (host of RM 1999); 1997/1999 papers with J. Muzio and E. Dubrova of Victoria; chair of RM 2021 as 'Michael Miller' and of RM 2025 as 'D. Michael Miller'"
+  - ids: [name:alan-mishchenko, name:alan-mischenko]
+    confidence: high
+    evidence: "two Latin spellings of one Russian name; 1999 and 2001 papers both with Marek Perkowski at Portland State; later at UC Berkeley with R. Brayton (2013)"
+  - ids: [name:dmitri-maslov, name:dmitry-maslov, name:d-maslov]
+    confidence: high
+    evidence: "two Latin spellings of one name; all papers on reversible circuits with Gerhard W. Dueck (University of New Brunswick) or D. Michael Miller, 2001-2005"
+  - ids: [name:yukihiro-iguchi, name:yukihiko-iguchi, name:y-iguchi]
+    confidence: medium
+    evidence: "Yukihiro Iguchi (Meiji University) writes with Tsutomu Sasao in 2003, 2005 and 2021; 'Yukihiko' (2005) is most likely a misprint"
+  - ids: [name:christoph-meinel, name:ch-meinel, name:c-meinel]
+    confidence: high
+    evidence: "University of Trier (host of RM 2003); OBDD and parity-OBDD papers with H. Sack, J. Gergov and M. Ghasemzadeh"
+  - ids: [name:mozammel-h-a-khan, name:m-md-mozammel-huq-azad-khan]
+    confidence: high
+    evidence: "Mozammel Huq Azad Khan (Bangladesh) writes on reversible and ternary quantum circuits with Marek Perkowski in 2001, 2003 and 2005"
+different:
+  - ids: [name:micah-thornton, name:mitchell-a-thornton]
+    confidence: high
+    evidence: "RM 2025 prints Micah Thornton and Mitchell Thornton as two co-authors of one paper"
+info:
+  - id: name:marek-a-perkowski
+    name: Marek A. Perkowski
+  - id: name:yukihiro-iguchi
+    name: Yukihiro Iguchi
