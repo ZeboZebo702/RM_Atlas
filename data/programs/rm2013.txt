@@ -1,0 +1,29 @@
+# RM 2013 (Reed-Muller 2013 Workshop)
+# source: https://www.lsi-cad.com/RM/RM2013_pro.pdf (fetched 2026-12-02)
+# May 24-25, 2013, Toyama, Japan (place from https://www.lsi-cad.com/RM/RM_history.html). Tentative programme.
+# Session 1 is "Invited Talk #1", Session 2 "Special Talk #2", Session 5 the poster session,
+# Session 7 a discussion on the future of the workshop (no talks).
+@session Session 1: Invited talk | T. Sasao
+@invited Recent topics on BDD/ZDDbased discrete structure manipulation | S. Minato
+@session Session 2: Special talk | J. Butler
+@invited Forty years of logic synthesis | T. Sasao
+@session Session 3 | M. Thornton
+A lower bound on the gate count of Toffoli-based reversible logic circuits | T. Hirayama; T. Murayama; K. Yamanaka; Y. Nishitani
+Recent approaches to optimization issues in synthesis of reversible circuits | M. Szyprowski; P. Kerntopf
+Digital logic synthesis for memristors | J. Burger; C. Teuscher; M. Perkowski
+@session Session 4 | G. Dueck; B. Steinbach
+Maximum throughput logic synthesis for stateful logic: A case study | D. Strukov; A. Mishchenko; R. Brayton
+Efficient regular expression matching method using ZBDDs | S. Nagayama
+On multiple-valued hyper-bent functions | C. Moraga; M. Stankovic; R. Stankovic; S. Stojkovic
+@session Session 5 (posters) | C. Moraga
+Mission planning analysis using decision diagrams | T. Manikas; M. Thornton; F. Chang
+Combinatorial computing – One object per clock | J. Butler; T. Sasao
+Template matching in quantum circuits optimization | M. Rahman; G. Dueck
+Variable reduction of index generation functions in Walsh-Hadamard domain | M. Stankovic; R. Stankovic
+Generalized multiple-valued swivel gate | M. Hawash; M. Perkowski
+Synthesis of incompletely specified logic functions with memristor-realized material implication gates | A. Raghuvanshi; M. Perkowski
+@session Session 6 | P. Kerntopf
+Pascal matrices, Reed-Muller expressions and Reed-Muller error correcting codes | R. Stankovic; J. Astola; C. Moraga
+Derivative operations for lattices of Boolean functions | B. Steinbach; C. Posthoff
+An improved reversible circuit synthesis approach using clustering of ESOP cubes | K. Datta; G. Rathi; I. Sengupta; H. Rahaman
+@session Session 7: Future of the workshop | T. Sasao

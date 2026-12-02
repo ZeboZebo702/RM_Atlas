@@ -1,0 +1,24 @@
+# RM 2009 (Reed-Muller Workshop 2009)
+# source: https://www.lsi-cad.com/RM/RM2009_pro.html (fetched 2026-12-02)
+# May 23-24, 2009, Naha, Okinawa, Japan (with ISMVL 2009). Tentative programme, last updated May 21, 2009.
+# The first Transform item is printed 'C. Moraga and R. Stankovic,"On a property of spectral transforms"';
+# the authors are moved after the "|". Page typo: "R. Dreschler" -> Drechsler.
+@session Opening+Special | T. Sasao
+@invited History of research on switching theory in Japan: On the contributions of Akira Nakashima | A. Yamada
+@session Transform | J. T. Butler
+On a property of spectral transforms | C. Moraga; R. Stankovic
+@session Decision Diagrams | T. Sasao
+Recent results on BDD based large-scale data processing for knowledge discovery | S. Minato
+Modularity in word-level decision diagrams | B. Alizadeh; M. Fujita
+Remarks on the representation of prototype functions in LP classifications by Walsh decision diagrams | R. Stankovic; S. Stankovic; J. Astola
+@session Reversible logic 1 | G. W. Dueck
+Toffoli gate cascade generation using ESOP minimization and QMDD based swapping | J. Rice; K. Fazel; K. Kent; M. Thornton
+Search space reduction for reversible logic synthesis by evaluating lower bounds | T. Hirayama; H. Higashiohno; Y. Nishitani
+@session Reversible logic 2 | C. Moraga
+Synthesizing reversible logic: An overview | R. Wille; R. Drechsler
+Synthesizing reversible circuits from irreversible specifications using Reed-Muller spectral techniques | M. Miller; G. Dueck; R. Wille
+Adaptive equivalence-checking for quantum circuits | S. Yamashita; I. Markov
+@session EXOR | D. M. Miller
+The Boolean differential calculas- Introduction and examples | B. Steinbach; C. Posthoff
+On the use of transeunt triangles to synthesize fixed-polarity Reed-Muller expansions of functions | J. T. Butler; G. Dueck; S. Yanushkevich; V. Shmerko
+Logic functions for cryptography- A Tutorial | J. T. Butler; T. Sasao

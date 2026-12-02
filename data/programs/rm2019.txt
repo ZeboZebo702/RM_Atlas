@@ -1,0 +1,18 @@
+# RM 2019 (2019 Reed-Muller Workshop)
+# source: https://www.lsi-cad.com/RM/RM2019_pro.pdf (fetched 2026-12-02)
+# May 24, 2019, Gillin Hall, University of New Brunswick, Fredericton, Canada. Workshop chair: Mitchell A. Thornton.
+# GAP: the programme names no session chairs. A plenary session "An open discussion regarding future
+# Reed-Muller Workshops" has no speaker and is left out.
+@session Invited Address 1 |
+@invited Stochastic Computing: Tutorial Introduction and Future Prospects | Vincent Gaudet
+@session Session I |
+Enumerative Analysis of Asymmetric Functions | Jon Butler; Tsutomu Sasao
+Bent functions, Bent Permutations and a Variety of Methods to Construct Them | Costas Karanikas; Nikolaos Atreas; Radomir Stanković
+A Hybrid Spectral Method for Checking Boolean Function Equivalence | Mathias Soeken; Eleonora Testa; Michael Miller
+@session Invited Address 2 |
+@invited A Quarter Century of EXOR Logic Synthesis: Memoir | Tsutomu Sasao
+@session Session II |
+Fixed Polarity Pascal Transforms with Computer Algebra Applications | Mitchell Thornton; Kaitlin Smith
+Geometric Refactoring of Quantum and Reversible Circuits: Quantum Layout | Martin Lukac; Georgiy Krylov
+@session Other Contributions |
+Reed-Muller Representations in Arithmetic Operations | Danila Gorodecky

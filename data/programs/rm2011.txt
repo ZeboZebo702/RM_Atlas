@@ -1,0 +1,30 @@
+# RM 2011 (Reed Muller 2011 Workshop)
+# source: https://www.lsi-cad.com/RM/RM2011_pro.html (fetched 2026-12-02)
+# May 25-26, 2011, Tuusula, Finland (place from https://www.lsi-cad.com/RM/RM_history.html). Tentative programme.
+# GAP: the page names no session chairs.
+# Page typos: "J. E.Rice" -> J. E. Rice; "H. Nextra" -> H. Nestra (Härmel Nestra, Tartu, co-author of M. Tombak and R. Ubar).
+@session Invited talk 1 |
+@invited Overview about Low-Level and High-Level Decision Diagrams for Diagnostic Modeling of Digital Systems | R. Ubar
+@session Transforms |
+Direct Reed-Muller Transform of Digital Logic Netlists | M. A. Thornton; J. Dworak
+Adaptive Hardware Based on the Inverse Walsh Transform | O. Keren
+Computing Fast Spectral Transforms on Graphics Processing Units Using OpenCL | D. B. Gajić; R. Stanković
+@session Optimization |
+Linear Transformations for Variable Reduction | T. Sasao
+Rule-Based Optimization of AND-XOR Expressions | D. Knysh; E. Dubrova
+An Algorithm for Producing Median Formulas for Boolean Functions | M. Couceiro; E. Lehtonen; J.-L. Marichal; T. Waldhauser
+@session Invited talk 2 |
+@invited Cryptographic Nonlinearity | K. Nyberg
+@session Reversible Logic |
+Improving ESOP-based Synthesis of Reversible Logic | N.M. Nayeem; J.E. Rice
+Decomposition of Reversible Logic Function Based on Cube-Reordering | M. Lukac; M. Kameyama; M. Perkowski; P. Kerntopf
+Online Testable Ternary Reversible Circuit | M. R. Rahman; J. E. Rice
+@session Cryptographic Boolean Functions & DDs |
+Classification and Generation of Bent Functions | B. Steinbach; C. Posthoff
+Representation of Resilient Boolean Functions Using Binary Decision Diagrams | S. Stankovic; J. Astola
+Remarks on Different Decision Diagrams | R. Stankovic; R. Ubar; J. Astola
+Linear Algorithms for Testing Superpositional Graphs | A. Peder; H. Nestra; J. Raik; M. Tombak; R. Ubar
+@session Quantum & Probabilistic |
+Mixed Polarity Reed Muller expressions for Quantum Computing Circuits | C. Moraga
+Reducing Quantum Cost in Reversible Toffoli Circuits | M. Szyprowski; P. Kerntopf
+Probabilistic AND-EXOR Networks | S. N. Yanushkevich; A. H. Tran; V. P. Shmerko; E. N. Zaitseva; V. Levashenko

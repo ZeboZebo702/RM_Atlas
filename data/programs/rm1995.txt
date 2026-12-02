@@ -1,0 +1,57 @@
+# RM 1995 (Reed-Muller'95: 2nd Workshop on Applications of the Reed-Muller Expansion in Circuit Design)
+# source: https://www.lsi-cad.com/RM/RM1995_pro.html (advance programme; fetched 2026-12-02)
+# August 27-29, 1995, Fujitsu Makuhari Systems Laboratory, Chiba, Japan. Welcome by Tsutomu Sasao and Masahiro Fujita.
+# Page typos: chair "Mark. A. Perkowski" -> Marek A. Perkowski; "Z. Xudong" (family name first) -> X. Zhao;
+# "Beate Bolling" -> Bollig (Beate Bollig, co-author of I. Wegener).
+@session Session 1: Representation of Discrete Functions I | W. Rosenstiel
+Graph-based representations of discrete functions | Shin-Ichi Minato
+Representation of logic functions using EXOR operators | Tsutomu Sasao
+@session Session 2: Decision Diagrams I | Bernd Becker
+Application of MTBDD to spectral transformations | E. M. Clarke; X. Zhao; M. Fujita
+A zero-suppressed BDD package with pruning and its application to GRM minimization | Hiroyuki Ochi
+The theory of zero-suppressed BDDs and the number of knight's tours | Martin Lobbing; Olaf Schroer; Ingo Wegener
+Spectral transforms decision diagrams | Radomir S. Stankovic; Tsutomu Sasao; Claudio Moraga
+@session Session 3: ESOP Minimization | Udo Kebschull
+Applications of graph based representations | Fabio Somenzi
+Synthesis of AND-EXOR expressions via satisfiability | Mario Escobar; Fabio Somenzi
+A simplification algorithm of AND-EXOR expressions for multiple-output functions | Takashi Hirayama; Yasuaki Nishitani
+An upper bound on the number of products in minimum ESOPs | Norio Koda; Tsutomu Sasao
+Application of ESOP minimization in machine learning and knowledge discovery | Marek A. Perkowski; Timothy Ross; Dave Gadd; Jeffrey A. Goldman; Ning Song
+ACEM: A minimization method for exclusive-OR sum of products expressions | Samuel E. Aborhey
+An efficient data structure for the minimization of EXOR sums | Jonathan Saul
+@session Session 4: Decision Diagrams II | Jonathan Saul
+Efficient computation of the probability and Reed-Muller spectra of Boolean functions using edge-valued binary decision diagrams | Sarma B. K. Vrudhula; Yung-Te Lai; Massoud Pedram
+On an arithmetic transform of Boolean functions | Jawahar Jain
+Ternary decision diagrams to represent ringsum-of-products forms | Koichi Yasuoka
+On variable ordering and decomposition type choice in OKFDDs | Rolf Drechsler; Bernd Becker; Andrea Jahnke
+Dynamic minimization of OKFDDs | Rolf Drechsler; Bernd Becker
+@session Session 5: Multi-level Logic Synthesis using EXORs | Shin-Ichi Minato
+A new representation of strongly unspecified switching functions and its application to multi-level AND/OR/EXOR synthesis | Marek A. Perkowski
+Multi-level logic synthesis based on pseudo-Kronecker decision diagrams and logical transformation | Tsutomu Sasao; Hiraku Hamachi; Seiji Wada; Munehiro Matsuura
+Synthesis of multi-level circuits using EXOR-gates | B. Steinbach; A. Wereszczynski
+Multiple domain logic synthesis | U. Kebschull; J. Bullmann; E. Schubert; W. Rosenstiel
+Unified decision diagrams: a representation for mixed AND-OR/EXOR combinational networks | Tomasz Kozlowski; Erik L. Dagless; Jonathan M. Saul
+Minimization of switching functions for a multiple-level EXOR realization | Gopal Lakhani
+@session Session 6: Complexity | Kiyoharu Hamaguchi
+Note on the complexity of binary moment diagram representations | Reinhard Enders
+Complexity theoretical aspects of OFDDs | Beate Bollig; Martin Lobbing; Martin Sauerhoff; Ingo Wegener
+Satisfiability problems for ordered functional decision diagrams | Ralph Werchner; Thilo Harich; Rolf Drechsler; Bernd Becker
+@session Session 7: Optimization of FPRMs, KROs, and GRMs | Christoph Meinel
+Exact minimization of fixed polarity Reed-Muller expressions using multi-terminal EXOR ternary decision diagram | Tsutomu Sasao; Fumitaka Izuhara
+Minimum polynominal implementation of systems of incompletely specified Boolean functions | Arkadij Zakrevskij
+Approximate minimization of generalized Reed-Muller forms | Xiaoqiang Zeng; Marek A. Perkowski; Andisheh Sarabi
+A new efficient algorithm for finding exact minimal generalized partially-mixed-polarity Reed-Muller expansion | Xiaoqiang Zeng; Haomin Wu; Marek A. Perkowski; Andisheh Sarabi
+Exact minimization of Kronecker expressions for symmetric functions | Bernd Becker; Rolf Drechsler
+GRMIN: A heuristic minimization algorithm for generalized Reed-Muller expression (poster only) | Debatosh Debnath; Tsutomu Sasao
+Fixed polarity Reed-Muller expressions of symmetric Boolean functions | Valery P. Suprun
+@session Session 8: Polynomial Expansions | Marek A. Perkowski
+Quasi-arithmetic polynomial expansions for quaternary functions | Bogdan J. Falkowski; Susanto Rahardja
+Family of fast transforms for GF(2) orthogonal logic | Bogdan J. Falkowski; Susanto Rahardja
+New families of universal additive canonical forms of switching functions | Marek A. Perkowski; Andisheh Sarabi; F. Rudolf Beyl
+Arithmetical canonical expansion of Boolean functions as generalized Reed-Muller series | S. N. Yanushkevich
+Fast Reed-Muller spectrum computation using output probabilities | M. A. Thornton; V. S. Nair
+@session Session 9: High-Speed and Testable Design | Kiyoshi Furuya
+Design of highly parallel circuits using EXOR gates for symmetrical logic operations | Masami Nakajima; Michitaka Kameyama
+State diagrams of elementary cellular automata with arbitrary boundary conditions | Poh Yong Koh; Kiyoshi Furuya
+Self-testable circuits with single fault detection | Roustam Kh. Latypov
+Online self-checking FPGA structures based on Reed-Muller networks | M. Riege; W. Anheier

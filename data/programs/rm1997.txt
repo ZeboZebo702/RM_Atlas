@@ -1,0 +1,39 @@
+# RM 1997 (Reed-Muller 97: 3rd International Workshop on Applications of the Reed-Muller Expansion in Circuit Design)
+# source: https://www.lsi-cad.com/RM/RM1997_pro.html (final programme; fetched 2026-12-02)
+# September 19-20, 1997, Oxford University, Oxford, UK (just after ESSCIRC 97). In cooperation with IFIP WG 10.5.
+# GAP: the talks have no session names and no chairs.
+@keynote Hybrid Spectral Transform Diagrams | Masahiro Fujita
+Reordering Based Synthesis | Andreas Hett; Rolf Drechsler; Bernd Becker
+ETDD-based Generation of Complex Terms for Incompletely Specified Boolean Functions | Gueesang Lee
+Minimized Generalized Partially Mixed Polarity Reed-Muller Expansion | M Marek-Sadowska; G Guner; T Krishnamurthy; S Gargeshwari; Ch Sharma
+Exclusive-OR of Two Sum-of Products Expressions: Simplification and an Upper Bound on the Number of Products | Debatosh Debnath; Tsutomu Sasao
+New Fast Approach to Approximate ESOP Minimization for Incompletely Specified Multi-Output Functions | Ning Song; Marek Perkowski
+Low Power Aspects of XOR based Circuit Design | Yibin Ye; Kaushik Roy; Rolf Drechsler
+Lattice Diagrams Using Reed-Muller Logic | Marek Perkowski; Malgorzata Chrzanowska-Jeske; Yang Xu
+Hardware Acceleration of Two-level ESOP Minimization Using CAMs | Jonathan Saul
+Two Hierarchies of Generalized Kronecker Trees, Forms, Decision Diagrams and Regular Layouts | Marek Perkowski; Lech Jozwiak; Rolf Drechsler
+Universal and Robust Testing of Stuck-Open Faults in Reed-Muller Canonical CMOS Circuits | D Das; S Chakraborty; B Bhattacharya
+@session Day 1 Posters |
+Non-Abelian Groups in Optimization of Decision Diagrams Representations of Discrete Functions | Radomir Stankovic
+Reed-Muller Transform and Wavelets Theory: An Alternative Look at Reed-Muller Expansions | Radomir Stankovic; Yasushi Endow
+Test Set Generation for Functional Decision Diagram Circuits using Genetic Algorithm | A Bystrov; A Almaini
+A General Data Structure for XOR-Decomposition of Sets of Switching Functions | Bernd Steinbach; Christian Lang
+Compact Testing of AND-EXOR Programmable Logic Arrays | Roustam Latypov
+Complexity Measures for AND-EXOR Expressions | Tsutomu Sasao
+Minimizing Polynomial Implementation of Weakly Specified Logic Functions and Systems | Arkadij Zakrevskij
+The Complexity of Symmetric Functions in the Polynomial Forms | Julia Manstivoda; Nikolay Peryazev
+Case Study: Manipulating EXOR-OBDDs by Means of Signatures | Christoph Meinel; Harald Sack
+Compilation of Fast Manipulation Algorithms for K*BMDs | Stefan Horeth; Rolf Drechsler
+Combinational Logic-Level Verification using Boolean Expression Diagrams | Henrik Hulgaard; Poul Williams; Henrik Andersen
+A Heuristic Procedure for Finding AND-OR-XOR Expansions of Incompletely Specified Boolean Functions | Elena Dubrova; Michael Miller; Jon Muzio
+A Canonical AND/EXOR Form that includes both the Generalized Reed-Muller Forms and Kronecker Reed-Muller Forms | Marek Perkowski; Lech Jozwiak; Rolf Drechsler
+A Critique of Mixed Exclusive-/Inclusive-OR Logic Synthesis for the Xilinx XC6200 FPGA | Paul Metzgen; Jonathan Saul
+A New Linearly Independent, Zhegalkin Galois Field Reed-Muller Logic | Karen Dill; Konika Ganguly; Robert Safranek; Marek Perkowski
+@session Panel |
+@panel Toward the future Reed-Muller Workshops | T. Sasao [moderator]
+@session Day 2 Posters |
+Decision Diagrams for Discrete Functions Representations | Radomir Stankovic
+On Self-dual Complements of Fixed Polarity Reed-Muller 2-forms | Ken Fok; Malgorzata Marek-Sadowska; Simone Boehringer
+Evolutionary Minimization of Generalized Reed-Muller Forms | Karen Dill; Marek Perkowski
+Decomposition of Logical Functions in Reed-Muller Logic | Elena Zaitseva; D Popel
+Parallel and Distributed Algorithms for Minimization of Incompletely Specified Logic Functions in Reed-Muller Domain | Svetlana Yanushkevich; Grzegorz Holowinski; Vlad Shmerko; Elena Zaitseva

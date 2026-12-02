@@ -1,0 +1,37 @@
+# RM 1993 (IFIP WG 10.5 Workshop on Applications of the Reed-Muller Expansion in Circuit Design)
+# source: https://www.lsi-cad.com/RM/RM1993_pro.html (advance programme; fetched 2026-12-02)
+# September 16-17, 1993, University of Hamburg, Hamburg, Germany (between the t-Workshop and EURO-DAC).
+# Programme and organisation committee: U. Kebschull, M. A. Perkowski, R. Rudell, T. Sasao, J. Saul, E. Schubert;
+# contact W. Rosenstiel. The page says 26 papers. Tags "(Poster)" and "(Demo Presentation)" are kept in the titles.
+# Page typo: "M.J. Perkowski" (author of the demo) -> M.A. Perkowski (Marek A. Perkowski, member of the committee).
+@session Session A: OR- vs. EXOR-based representations | W. Rosenstiel
+Towards a Mixed Exclusive-/Inclusive-OR Factored Form | J. Saul
+The Complexity of Mod-2 Sum PLA's for Symmetric Functions | U. Rollwage
+How much ExOR Improves on OR? | C. Damm
+Minimization of AND-ExOR expressions | B. Steinbach; G. Kempe
+XOR Canonical Forms of Switching Functions (Poster) | M.A. Perkowski; A. Sarabi; F.R. Beyl
+Reed-Muller Integrated Research/Teaching/Design Environment (Demo Presentation) | M.A. Perkowski
+@session Session B: Logic Synthesis Methods | T. Sasao
+Multilevel Logic Synthesis for Cellular FPGAs Based on Orthogonal Expansions | I. Schaefer; M.A. Perkowski; H. Wu
+A Fundamental Theorem for EXOR Circuits | M.A. Perkowski
+Synthesis of Multi-level Reed Muller Circuits using Matrix Transformations | G. Lee; J.-Y. Chang; T.T. Hwang; Mary J. Irwin; Robert M. Owens
+Optimization of the Reed-Muller Exclusive-OR Expansions with Mixed Polarity for Completely and Incompletely Specified Functions | M.K. Habib
+A Numerical Method for Reed-Muller Circuit Synthesis (Poster) | M.A. Thornton; V.S.S. Nair
+@session Session C: Theoretical studies | M.A. Perkowski
+Fast Walsh Transform Computation with Binary Decision Diagram | E.M. Clarke; X. Zhao; M. Fujita; Y. Matsunaga
+Spectral Transforms for Large Boolean Functions with Applications to Technology Mapping | E.M. Clarke; K.L. McMillan; X. Zhao; M. Fujita
+An Exact Minimization of AND-EXOR Expressions Using BDDs | T. Sasao
+LP Characteristic Vector of Logic Functions | N. Koda; T. Sasao
+Multilevel Logic Minimization Using K-map XOR Patterns (Poster) | R.F. Tinder
+Estimations of Shennon's Function for Polarity Reed-Muller Expressions (Poster) | V. Suprun
+@session Session D: Testability Aspects | J. Saul
+Rapid Prototyping of Fully Testable Multi-Level AND/ExOR Networks | R. Drechsler; B. Becker
+Testability of a Class of Multi-level Reed Muller Circuits | G. Lee; M. Hwang; Mary Jane Irwin; Robert M. Owens
+Minimization of Parity-Checked Fault-Secure AND/EXOR Networks | M. Eggerstedt; N. Hendrich; K. von der Heide
+Design for Testability Properties of AND/XOR Networks | A. Sarabi; M.A. Perkowski
+An Approach to PLA Test Pattern Generation Using Reed-Muller Networks (Poster) | M. Riege; W. Anheier
+@session Session E: Graph-based Representations | M. Fujita
+On the Implementation of a Package for Efficient Representation and Manipulation of Functional Decision Diagrams | B. Becker; R. Drechsler; M. Theobald
+Mod-2-OBBDs -- a Generalization of OBDDs and EXOR-Sum-of-Products | J. Gergov; C. Meinel
+Some Optimizations for Functional Decision Diagrams | E. Schubert; U. Kebschull; W. Rosenstiel
+Reed-Muller Binary Decision Diagrams (Poster) | L. McKenzie; L. Xu; A.E.A. Almaini

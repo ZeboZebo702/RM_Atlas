@@ -1,0 +1,32 @@
+# RM 2001 (5th International Workshop on Applications of the Reed-Muller Expansion in Circuit Design, "Reed-Muller 01")
+# source: https://www.lsi-cad.com/RM/RM2001_pro.html (fetched 2026-12-02)
+# August 10-11, 2001, Mississippi State University, Starkville, MS, USA.
+# GAP: the page names no session chairs, and has no Session 6.
+# Page encoding error "Å-OBDDs" -> "⊕-OBDDs" (the Symbol-font sign for XOR).
+# Page typos: "Vlad P. Smerko" -> Shmerko; "Svetlana N. Yanuskevich" -> Yanushkevich.
+@session Session 1 - Decision Diagrams |
+Representation of Incompletely Specified Switching Functions Using Pseudo-Kronecker Decision Diagrams | Munehiro Matsuura; Tsutomu Sasao
+Improving XOR-Node Placement for ⊕-OBDDs | Christoph Meinel; Harald Sack
+Minimization of BDDs Using Linear Transformation of Variables | A. V. Kolpakov; R. Kh. Latypov
+@session Session 2 - Decomposition and Function Analysis |
+New Generalizations of Shannon Decomposition | Pawel Kerntopf
+A General Decomposition for Reversible Logic | M. Perkowski; L. Jozwiak; P. Kerntopf; A. Mischenko; A. Al-Rabadi; A. Coppola; A. Buller; X. Song; M. Md. Mozammel Huq Azad Khan; S. Yanushkevich; V. Shmerko; M. Chrzanowska-Jeske
+Boolean Representations of Binary Time Series | D. Bochmann
+@session Session 3 - ESOP Minimization |
+SNF: A Special Normal Form for ESOPs | Bernd Steinbach; Alan Mischenko
+A Method to Find the Best Mixed Polarity Reed-Muller Expression Using Transeunt Triangle | Gerhard W. Dueck; Dmitry Maslov; Jon T. Butler; Vlad P. Shmerko; Svetlana N. Yanushkevich
+Algebra of MXOR/MXNOR Functions and their Usage in Boolean Function Minimization | T. Raju Damarla; Wei Su
+Fast Heuristic Minimization of Exclusive-Sums-of-Products | Alan Mischenko; Marek Perkowski
+@session Session 4 - Layout and Physical Design |
+Layout Driven Synthesis of Lattice Circuits | Per Lindgren; Mikael Kerttu; Rolf Drechsler
+Shannon and Davio Sets of New Lattice Structures for Logic Synthesis in Three-Dimensional Space | Anas Al-Rabadi; Marek Perkowski
+New Classes of Multi-valued Reversible Decompositions for Three-Dimensional Layout | Anas Al-Rabadi; Marek Perkowski
+@session Session 5 - Spectral Methods |
+Relating Arithmetic and Walsh Spectra for Verification by Implicit Error Modeling | Katarzyna Radecka; Zeljko Zilic
+Transformations Amongst the Walsh, Haar, Arithmetic and Reed-Muller Spectral Domains | Mitch Thornton; D. Michael Miller; Rolf Drechsler
+Families of New Multi-valued Reed-Muller-based Spectral Transforms | Anas Al-Rabadi; Marek Perkowski
+@session Session 7 - Synthesis and Testing |
+An Algorithm for Detecting XOR-Type Logic | Elena Dubrova; Tomas Bengtsson
+Universal and Robust Testing of Stuck-Open Faults in GRM and EDOP Circuits | Hafizur Rahaman; Debesh K. Das; Bhargab B. Bhattacharya
+@session Session 8 - Quantum and Reversible Logic |
+@invited Tutorial: Quantum and Reversible Logic (not in the proceedings) | Marek Perkowski

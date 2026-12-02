@@ -1,0 +1,23 @@
+# RM 2007 (Reed-Muller 2007: a workshop on Applications of the Reed-Muller Expansion in Circuit Design
+#   and Representations and Methodology of Future Computing Technology)
+# source: https://www.lsi-cad.com/RM/RM2007_pro.html (fetched 2026-12-02)
+# May 16, 2007, Oslo, Norway (place from https://www.lsi-cad.com/RM/RM_history.html). Preliminary programme.
+# GAP: the page names no session chairs.
+# Page encoding error "Radomir S. Stankovi-" -> Stanković (the last letter was lost).
+@session Session A |
+Building Free Binary Decision Diagrams Using SAT Solvers | Robert Wille; Gorschwin Fey; Rolf Drechsler
+Remarks on the Complexity of Arithmetic Representations of Elementary Functions for Circuit Design | Radomir S. Stanković; Jaakko Astola
+Most Complex Boolean Functions | Bernd Steinbach
+@session Session B |
+Characterization of Some Forms of Symmetry of Boolean Functions in the Reed Muller Spectral Domain | Claudio Moraga; Radomir S. Stanković
+Eigenfunction of Reed-Muller Transformations | T. Sasao; J. T. Butler
+Estimating the Quality of AND-EXOR Optimization Results | Sebastian Kinder; Gorschwin Fey; Rolf Drechsler
+@session Session C |
+ESOP Transformation to Majority Gates for Quantum Dot Cellular Automata Logic Synthesis | David Y. Feinstein; Mitchell A. Thornton
+Some Remarks on Reversible Logic Synthesis | Pawel Kerntopf
+Realization of Incompletely Specified Functions in Minimized Reversible Cascades | Manjith Kumar; Bala Iyer; Natalie Metzger; Ying Wang; Marek Perkowski
+Synthesis and Optimization of Reversible Circuits | Y. Van Rentergem; A. De Vos
+@session Session D |
+Search for Universal Ternary Quantum Gate Sets with Exact Minimum Costs | Normen Giesecke; Dong Hwa Kim; Sazzad Hossain; Marek Perkowski
+Quantum Behaviors: Synthesis and Measurement | Martin Lukac; Normen Giesecke; Sazzad Hossain; Marek Perkowski; Dong Hwa Kim
+Quantum Logic Circuit Simulation Based on the QMDD Data Structure | David Goodman; Mitchell A. Thornton; David Y. Feinstein; D. Michael Miller
