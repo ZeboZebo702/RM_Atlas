@@ -1,7 +1,7 @@
 # RM 2003 (6th International Symposium on Representations and Methodology of Future Computing Technology)
 # source: https://www.lsi-cad.com/RM/RM2003_pro.html (fetched 2026-12-02)
 # March 10-11, 2003, Trier, Germany. The page is the preliminary programme, updated 18 March 2003.
-# GAP: the page names no session chairs.
+# GAP: the page names no session chairs (the organisers have no record of them).
 # The page says two Session 4 posters were not presented (absent authors): Pottosin et al. and
 # A. Al-Rabadi "Reversible Logic Synthesis ...". They are kept, as they are in the programme.
 @session Session 1 |

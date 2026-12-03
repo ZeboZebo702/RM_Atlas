@@ -1,7 +1,7 @@
 # RM 2011 (Reed Muller 2011 Workshop)
 # source: https://www.lsi-cad.com/RM/RM2011_pro.html (fetched 2026-12-02)
 # May 25-26, 2011, Tuusula, Finland (place from https://www.lsi-cad.com/RM/RM_history.html). Tentative programme.
-# GAP: the page names no session chairs.
+# GAP: the page names no session chairs (the organisers have no record of them).
 # Page typos: "J. E.Rice" -> J. E. Rice; "H. Nextra" -> H. Nestra (Härmel Nestra, Tartu, co-author of M. Tombak and R. Ubar).
 @session Invited talk 1 |
 @invited Overview about Low-Level and High-Level Decision Diagrams for Diagnostic Modeling of Digital Systems | R. Ubar

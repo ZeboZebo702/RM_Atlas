@@ -21,8 +21,8 @@ Type a name or a word of a title in the search box.
 | | |
 |---|---|
 | Workshops with a programme | 17 of 17 (RM 1993 to 2025) |
-| Papers | 287 |
-| Invited talks, tutorials, keynotes and panels | 16 |
+| Papers | 286 |
+| Invited talks, tutorials, keynotes and panels | 17 |
 | Authors of papers | 293 |
 | Speakers and session chairs without a paper | 6 |
 | Co-author links | 499 |
@@ -41,12 +41,10 @@ were corrected. Dates and places of the workshops are in [`data/workshops.yaml`]
 
 ## What is missing
 
-- **Session chairs** are not given for RM 1997, 1999, 2001, 2003, 2007, 2011, 2015, 2017, 2019 and 2021;
-  for RM 2005 they are "to be decided".
-- **RM 2017**: the history page links the 2019 programme by mistake, so the list comes from the
-  table of contents of the workshop record; one sign in one title was lost in the PDF text.
-- Several programmes are *preliminary* or *tentative* (2003, 2005, 2007, 2009, 2011, 2013):
-  a few talks may have changed at the workshop.
+- **Session chairs** are not given for RM 1997, 1999, 2001, 2003, 2007, 2011, 2015, 2019 and 2021;
+  for RM 2005 they are "to be decided". The organisers have no other record of them.
+- Several programmes are *preliminary* or *tentative* (2003, 2005, 2007, 2009, 2011, 2013), and no
+  final versions are kept: a few talks may have changed at the workshop.
 - Many names, mostly before 2015, are printed with initials only. Affiliations are not recorded.
 
 If you have an old programme or record, please open an issue.

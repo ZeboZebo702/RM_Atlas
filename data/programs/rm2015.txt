@@ -1,7 +1,8 @@
 # RM 2015 (Reed-Muller 2015 Workshop)
 # source: https://www.lsi-cad.com/RM/RM2015_pro.html (fetched 2026-12-02)
-# May 21, 2015, Waterloo, Ontario, Canada (the history page writes "Walterloo").
-# GAP: the page has no sessions and no chairs; an informal "Open Session" of work in progress has no titles.
+# May 21, 2015, Waterloo, Ontario, Canada.
+# GAP: the page has no sessions and no chairs (the organisers have no record of them). The "Open Session"
+# had no talks: it was used to plan the next chair and place of the workshop (T. Sasao, 2026-12-03).
 # Page typo: "Radomir S. Stankovic'" -> Stanković.
 @invited The Boolean Differential Calculus - a Compact Introduction and Selected Applications | Bernd Steinbach
 Self-Inverse Functions and Palindromic Circuits | Mathias Soeken; Michael Kirkedal Thomsen; Gerhard W. Dueck; D. Michael Miller

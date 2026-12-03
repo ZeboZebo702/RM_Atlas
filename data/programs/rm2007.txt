@@ -2,7 +2,7 @@
 #   and Representations and Methodology of Future Computing Technology)
 # source: https://www.lsi-cad.com/RM/RM2007_pro.html (fetched 2026-12-02)
 # May 16, 2007, Oslo, Norway (place from https://www.lsi-cad.com/RM/RM_history.html). Preliminary programme.
-# GAP: the page names no session chairs.
+# GAP: the page names no session chairs (the organisers have no record of them).
 # Page encoding error "Radomir S. Stankovi-" -> Stanković (the last letter was lost).
 @session Session A |
 Building Free Binary Decision Diagrams Using SAT Solvers | Robert Wille; Gorschwin Fey; Rolf Drechsler

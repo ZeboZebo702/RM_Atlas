@@ -15,13 +15,14 @@ None open.
 Joined because there was only one matching full name, but the papers have
 no co-author in common. Most are right; a few may be two people.
 
-- Gerhard W. Dueck (2001, 2003, 2005, 2009, 2013, 2015): written as Gerhard W. Dueck; G. W. Dueck; G. Dueck
+- Gerhard W. Dueck (2001, 2003, 2005, 2009, 2013, 2015, 2017): written as Gerhard W. Dueck; G. W. Dueck; G. Dueck
 - Jonathan M. Saul (1993, 1995, 1997, 1999): written as Jonathan M. Saul; Jonathan Saul; J. Saul
 - Masahiro Fujita (1993, 1995, 1997, 1999, 2005, 2009): written as Masahiro Fujita; M. Fujita
 - Elena Dubrova (1997, 1999, 2001, 2003, 2011, 2017, 2023): written as Elena Dubrova; E. Dubrova
 - Debesh K. Das (1997, 1999, 2001, 2005): written as Debesh K. Das; D Das
 - Jackie Rice (1999, 2009, 2011): written as Jackie Rice; J. E. Rice; J.E. Rice; J. Rice
 - Malgorzata Marek-Sadowska (1997, 1999): written as Malgorzata Marek-Sadowska; M Marek-Sadowska
+- Mathias Soeken (2015, 2017, 2019, 2021): written as Mathias Soeken; M. Soeken
 - Bhargab B. Bhattacharya (1997, 1999, 2001): written as Bhargab B. Bhattacharya; B Bhattacharya
 - Gueesang Lee (1993, 1997): written as Gueesang Lee; G. Lee
 - Hafizur Rahaman (2001, 2005, 2013): written as Hafizur Rahaman; H. Rahaman
@@ -30,7 +31,7 @@ no co-author in common. Most are right; a few may be two people.
 - William N. N. Hung (2003, 2005): written as William N. N. Hung; W.N.N. Hung
 - Yukihiro Iguchi (2003, 2005, 2021): written as Yukihiro Iguchi; Yukihiko Iguchi; Y. Iguchi
 - Shin-Ichi Minato (1995, 2009, 2013): written as Shin-Ichi Minato; S. Minato
-- Shinobu Nagayama (2013, 2023, 2025): written as Shinobu Nagayama; S. Nagayama
+- Shinobu Nagayama (2013, 2017, 2023, 2025): written as Shinobu Nagayama; S. Nagayama
 - Udo Kebschull (1993, 1995): written as Udo Kebschull; U. Kebschull
 - A.E.A. Almaini (1993, 1997): written as A.E.A. Almaini; A Almaini
 - Carsten Damm (1993, 2005): written as Carsten Damm; C. Damm

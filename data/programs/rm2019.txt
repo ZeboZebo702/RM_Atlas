@@ -1,7 +1,7 @@
 # RM 2019 (2019 Reed-Muller Workshop)
 # source: https://www.lsi-cad.com/RM/RM2019_pro.pdf (fetched 2026-12-02)
 # May 24, 2019, Gillin Hall, University of New Brunswick, Fredericton, Canada. Workshop chair: Mitchell A. Thornton.
-# GAP: the programme names no session chairs. A plenary session "An open discussion regarding future
+# GAP: the programme names no session chairs (the organisers have no record of them). A plenary session "An open discussion regarding future
 # Reed-Muller Workshops" has no speaker and is left out.
 @session Invited Address 1 |
 @invited Stochastic Computing: Tutorial Introduction and Future Prospects | Vincent Gaudet
