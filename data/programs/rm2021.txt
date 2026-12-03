@@ -1,9 +1,10 @@
 # RM 2021 (Reed-Muller Workshop 2021, a virtual workshop after ISMVL 2021)
 # source: https://www.lsi-cad.com/RM/RM2021.pdf (fetched 2026-12-02); chair and committee from https://www.lsi-cad.com/RM/RM2021.html
 # May 28, 2021, online. Chair: Michael Miller (University of Victoria).
-# GAP: the programme names no session chairs. Session I has one talk with no label; it is counted as a paper.
+# GAP: the programme names no session chairs (the organisers have no record of them).
+# The Session I talk of Mathias Soeken was an invited talk (T. Sasao, 2026-12-03).
 @session Session I |
-The Multiplicative Complexity of Boolean Functions | Mathias Soeken
+@invited The Multiplicative Complexity of Boolean Functions | Mathias Soeken
 @session Session II |
 Polynomial Formal Verification of Area-efficient and Fast Adders | Alireza Mahzoon; Rolf Drechsler
 Analysis of Quantum Circuits with Boolean Inputs using the XBOOLE Monitor XBM 2 | Bernd Steinbach; Martin Lukac

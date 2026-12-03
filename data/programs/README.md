@@ -3,9 +3,8 @@
 One text file per workshop, `rm<year>.txt`, copied by hand from the programmes and workshop records
 that Tsutomu Sasao keeps for every Reed-Muller Workshop at https://www.lsi-cad.com/RM/RM_history.html:
 - RM 1993-2011 and 2015: the programme web pages (`RM<year>_pro.html`);
-- RM 2013, 2019, 2021, 2023, 2025: the programmes in PDF (`RM<year>_pro.pdf` or `RM<year>.pdf`);
-- RM 2017: the table of contents of the workshop record (`RM2017.pdf`), because the history page
-  links the 2019 programme for 2017 by mistake.
+- RM 2013, 2017, 2019, 2021, 2023, 2025: the programmes in PDF (`RM<year>_pro.pdf` or `RM<year>.pdf`);
+  for RM 2017 the fuller titles of the workshop record (`RM2017.pdf`) are used.
 The file is named in `data/workshops.yaml` (field `program`).
 
 ## Format

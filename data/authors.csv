@@ -1,15 +1,15 @@
 person_id,name,other_spellings,papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
 name:m-a-perkowski,Marek A. Perkowski,Marek M. Perkowski; Marek Perkowski; M.A. Perkowski; M. A. Perkowski; M. Perkowski,45,1,2,1993,2013,1993 1995 1997 1999 2001 2003 2005 2007 2011 2013,54,0,high,"checked (same): Portland State University; AND-EXOR, ESOP, lattice and reversible-circuit papers at every RM from 1993 to 2013, with the same students; 'Marek M.' (2005) is a misprint"
 name:radomir-s-stankovic,Radomir S. Stanković,Radomir S. Stankovic; Radomir Stankovic; Radomir Stanković; R. S. Stankovic; R. Stankovic; R. Stanković,30,0,0,1995,2025,1995 1997 1999 2003 2005 2007 2009 2011 2013 2015 2017 2019 2021 2023 2025,16,0,high,"short and full spellings of one name, with shared co-authors"
-name:t-sasao,Tsutomu Sasao,T. Sasao,25,3,6,1993,2023,1993 1995 1997 1999 2001 2003 2005 2007 2009 2011 2013 2015 2019 2021 2023,14,0,high,"short and full spellings of one name, with shared co-authors"
+name:t-sasao,Tsutomu Sasao,T. Sasao,25,3,7,1993,2023,1993 1995 1997 1999 2001 2003 2005 2007 2009 2011 2013 2015 2017 2019 2021 2023,14,0,high,"short and full spellings of one name, with shared co-authors"
 name:r-drechsler,Rolf Drechsler,R. Drechsler,23,0,0,1993,2023,1993 1995 1997 1999 2001 2007 2009 2015 2021 2023,24,0,high,"short and full spellings of one name, with shared co-authors"
-name:claudio-moraga,Claudio Moraga,C. Moraga,17,0,3,1995,2025,1995 1999 2005 2007 2009 2011 2013 2017 2021 2023 2025,6,0,high,"short and full spellings of one name, with shared co-authors"
+name:claudio-moraga,Claudio Moraga,C. Moraga,17,0,4,1995,2025,1995 1999 2005 2007 2009 2011 2013 2017 2021 2023 2025,6,0,high,"short and full spellings of one name, with shared co-authors"
 name:mitchell-a-thornton,Mitchell A. Thornton,Mitchell Thornton; Mitch Thornton; M. A. Thornton; M.A. Thornton; M. Thornton,15,0,3,1993,2025,1993 1995 1999 2001 2005 2007 2009 2011 2013 2017 2019 2021 2023 2025,18,0,high,checked (different): RM 2025 prints Micah Thornton and Mitchell Thornton as two co-authors of one paper
 name:b-steinbach,Bernd Steinbach,B. Steinbach,13,1,1,1993,2021,1993 1995 1997 1999 2001 2003 2007 2009 2011 2013 2015 2017 2021,8,0,high,"short and full spellings of one name, with shared co-authors"
 name:j-astola,Jaakko T. Astola,Jaakko Astola; J. Astola,13,0,0,2003,2025,2003 2005 2007 2009 2011 2013 2015 2017 2021 2023 2025,9,0,high,"short and full spellings of one name, with shared co-authors"
-name:d-michael-miller,D. Michael Miller,Michael Miller; D. M. Miller; M. Miller,12,0,2,1997,2023,1997 1999 2001 2003 2005 2007 2009 2015 2017 2019 2021 2023,13,0,high,checked (same): University of Victoria (host of RM 1999); 1997/1999 papers with J. Muzio and E. Dubrova of Victoria; chair of RM 2021 as 'Michael Miller' and of RM 2025 as 'D. Michael Miller'
+name:d-michael-miller,D. Michael Miller,Michael Miller; D. M. Miller; M. Miller,12,0,3,1997,2023,1997 1999 2001 2003 2005 2007 2009 2015 2017 2019 2021 2023,13,0,high,checked (same): University of Victoria (host of RM 1999); 1997/1999 papers with J. Muzio and E. Dubrova of Victoria; chair of RM 2021 as 'Michael Miller' and of RM 2025 as 'D. Michael Miller'
 name:m-stankovic,Milena Stanković,Milena Stankovic; M. Stankovic,10,0,0,2003,2025,2003 2013 2017 2021 2023 2025,5,0,high,"short and full spellings of one name, with shared co-authors"
-name:gerhard-w-dueck,Gerhard W. Dueck,G. W. Dueck; G. Dueck,9,0,2,2001,2015,2001 2003 2005 2009 2013 2015,10,0,medium,short spelling (initials) joined to the only matching full name; no shared co-author
+name:gerhard-w-dueck,Gerhard W. Dueck,G. W. Dueck; G. Dueck,9,0,3,2001,2017,2001 2003 2005 2009 2013 2015 2017,10,0,medium,short spelling (initials) joined to the only matching full name; no shared co-author
 name:pawel-kerntopf,Pawel Kerntopf,P. Kerntopf,9,0,1,2001,2017,2001 2003 2007 2011 2013 2017,16,0,high,"short and full spellings of one name, with shared co-authors"
 name:jon-t-butler,Jon T. Butler,J. T. Butler; Jon Butler; J. Butler,8,0,2,2001,2023,2001 2007 2009 2013 2019 2021 2023,6,0,high,"short and full spellings of one name, with shared co-authors"
 name:b-becker,Bernd Becker,B. Becker,8,0,1,1993,1999,1993 1995 1997 1999,7,0,high,"short and full spellings of one name, with shared co-authors"
@@ -27,7 +27,6 @@ name:dmitri-maslov,Dmitri Maslov,Dmitry Maslov; D. Maslov,5,0,0,2001,2005,2001 2
 name:takashi-hirayama,Takashi Hirayama,T. Hirayama,5,0,0,1995,2017,1995 2003 2009 2013 2017,6,4,high,"short and full spellings of one name, with shared co-authors"
 name:vlad-shmerko,Vlad P. Shmerko,Vlad Shmerko; V. P. Shmerko; V. Shmerko,5,0,0,1997,2011,1997 2001 2009 2011,18,0,high,"short and full spellings of one name, with shared co-authors"
 name:yasuaki-nishitani,Yasuaki Nishitani,Y. Nishitani,5,0,0,1995,2017,1995 2003 2009 2013 2017,6,4,high,"short and full spellings of one name, with shared co-authors"
-name:mathias-soeken,Mathias Soeken,,4,1,0,2015,2021,2015 2017 2019 2021,6,0,high,one spelling of the name
 name:c-posthoff,Christian Posthoff,C. Posthoff,4,0,0,2009,2017,2009 2011 2013 2017,1,0,high,"short and full spellings of one name, with shared co-authors"
 name:d-das,Debesh K. Das,D Das,4,0,0,1997,2005,1997 1999 2001 2005,4,3,medium,short spelling (initials) joined to the only matching full name; no shared co-author
 name:harald-sack,Harald Sack,H. Sack,4,0,0,1997,2003,1997 1999 2001 2003,1,10,high,"short and full spellings of one name, with shared co-authors"
@@ -36,6 +35,7 @@ name:lech-jozwiak,Lech Jozwiak,Lech Jóźwiak; L. Jozwiak,4,0,0,1997,2001,1997 1
 name:m-marek-sadowska,Malgorzata Marek-Sadowska,M Marek-Sadowska,4,0,0,1997,1999,1997 1999,8,2,medium,short spelling (initials) joined to the only matching full name; no shared co-author
 name:robert-wille,Robert Wille,R. Wille,4,0,0,2007,2015,2007 2009 2015,5,0,high,"short and full spellings of one name, with shared co-authors"
 name:x-song,Xiaoyu Song,X. Song,4,0,0,2001,2005,2001 2003 2005,13,0,high,"short and full spellings of one name, with shared co-authors"
+name:mathias-soeken,Mathias Soeken,M. Soeken,3,2,1,2015,2021,2015 2017 2019 2021,6,0,medium,short spelling (initials) joined to the only matching full name; no shared co-author
 name:b-bhattacharya,Bhargab B. Bhattacharya,B Bhattacharya,3,0,0,1997,2001,1997 1999 2001,4,3,medium,short spelling (initials) joined to the only matching full name; no shared co-author
 name:debatosh-debnath,Debatosh Debnath,,3,0,0,1995,1999,1995 1997 1999,1,0,high,one spelling of the name
 name:e-m-clarke,E.M. Clarke,E. M. Clarke,3,0,0,1993,1995,1993 1995,4,1,high,one spelling of the name
@@ -54,9 +54,9 @@ name:w-n-n-hung,William N. N. Hung,W.N.N. Hung,3,0,0,2003,2005,2003 2005,3,0,med
 name:x-zhao,X. Zhao,,3,0,0,1993,1995,1993 1995,4,1,high,one spelling of the name
 name:yukihiro-iguchi,Yukihiro Iguchi,Yukihiko Iguchi; Y. Iguchi,3,0,0,2003,2021,2003 2005 2021,4,0,medium,"checked (same): Yukihiro Iguchi (Meiji University) writes with Tsutomu Sasao in 2003, 2005 and 2021; 'Yukihiko' (2005) is most likely a misprint"
 name:shin-ichi-minato,Shin-Ichi Minato,S. Minato,2,1,1,1995,2013,1995 2009 2013,0,44,medium,short spelling (initials) joined to the only matching full name; no shared co-author
+name:s-nagayama,Shinobu Nagayama,S. Nagayama,2,0,2,2013,2025,2013 2017 2023 2025,2,0,medium,short spelling (initials) joined to the only matching full name; no shared co-author
 name:w-rosenstiel,W. Rosenstiel,,2,0,2,1993,1995,1993 1995,3,11,high,one spelling of the name
 name:r-ubar,R. Ubar,,2,1,0,2011,2011,2011,6,0,high,one spelling of the name
-name:s-nagayama,Shinobu Nagayama,S. Nagayama,2,0,1,2013,2025,2013 2023 2025,2,0,medium,short spelling (initials) joined to the only matching full name; no shared co-author
 name:u-kebschull,Udo Kebschull,U. Kebschull,2,0,1,1993,1995,1993 1995,3,11,medium,short spelling (initials) joined to the only matching full name; no shared co-author
 name:a-e-a-almaini,A.E.A. Almaini,A Almaini,2,0,0,1993,1997,1993 1997,3,8,medium,short spelling (initials) joined to the only matching full name; no shared co-author
 name:arkadij-zakrevskij,Arkadij Zakrevskij,,2,0,0,1995,1997,1995 1997,0,30,high,one spelling of the name

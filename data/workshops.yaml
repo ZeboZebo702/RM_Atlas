@@ -26,7 +26,7 @@
 - {n: 10, year: 2011, dates: "May 25-26, 2011", place: "Tuusula, Finland", web: "https://www.lsi-cad.com/RM/RM2011_pro.html", program: rm2011.txt, checked: true}
 - {n: 11, year: 2013, dates: "May 24-25, 2013", place: "Toyama, Japan", web: "https://www.lsi-cad.com/RM/RM2013_pro.pdf", program: rm2013.txt, checked: true}
 - {n: 12, year: 2015, dates: "May 21, 2015", place: "Waterloo, Canada", web: "https://www.lsi-cad.com/RM/RM2015_pro.html", program: rm2015.txt, checked: true}
-- {n: 13, year: 2017, dates: "May 24-25, 2017", place: "Novi Sad, Serbia", web: "https://www.lsi-cad.com/RM/RM2017.pdf", program: rm2017.txt, checked: true}
+- {n: 13, year: 2017, dates: "May 24-25, 2017", place: "Novi Sad, Serbia", web: "https://www.lsi-cad.com/RM/RM2017_pro.pdf", program: rm2017.txt, checked: true}
 - {n: 14, year: 2019, dates: "May 24, 2019", place: "Fredericton, Canada", web: "https://www.lsi-cad.com/RM/RM2019_pro.pdf", program: rm2019.txt, checked: true}
 - {n: 15, year: 2021, dates: "May 28, 2021", place: "Online", web: "https://www.lsi-cad.com/RM/RM2021.html", program: rm2021.txt, checked: true}
 - {n: 16, year: 2023, dates: "May 24, 2023", place: "Matsue, Japan (hybrid)", web: "https://www.lsi-cad.com/RM/RM2023.html", program: rm2023.txt, checked: true}
