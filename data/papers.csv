@@ -1,6 +1,6 @@
 edition,year,kind,title,people,session,programme
 1,1993,session,Session A: OR- vs. EXOR-based representations,W. Rosenstiel,,rm1993.txt
-1,1993,paper,Towards a Mixed Exclusive-/Inclusive-OR Factored Form,Jonathan M. Saul,Session A: OR- vs. EXOR-based representations,rm1993.txt
+1,1993,paper,Towards a Mixed Exclusive-/Inclusive-OR Factored Form,Jonathan Saul,Session A: OR- vs. EXOR-based representations,rm1993.txt
 1,1993,paper,The Complexity of Mod-2 Sum PLA's for Symmetric Functions,U. Rollwage,Session A: OR- vs. EXOR-based representations,rm1993.txt
 1,1993,paper,How much ExOR Improves on OR?,Carsten Damm,Session A: OR- vs. EXOR-based representations,rm1993.txt
 1,1993,paper,Minimization of AND-ExOR expressions,Bernd Steinbach; G. Kempe,Session A: OR- vs. EXOR-based representations,rm1993.txt
@@ -19,7 +19,7 @@ edition,year,kind,title,people,session,programme
 1,1993,paper,LP Characteristic Vector of Logic Functions,Norio Koda; Tsutomu Sasao,Session C: Theoretical studies,rm1993.txt
 1,1993,paper,Multilevel Logic Minimization Using K-map XOR Patterns (Poster),R.F. Tinder,Session C: Theoretical studies,rm1993.txt
 1,1993,paper,Estimations of Shennon's Function for Polarity Reed-Muller Expressions (Poster),Valery P. Suprun,Session C: Theoretical studies,rm1993.txt
-1,1993,session,Session D: Testability Aspects,Jonathan M. Saul,,rm1993.txt
+1,1993,session,Session D: Testability Aspects,Jonathan Saul,,rm1993.txt
 1,1993,paper,Rapid Prototyping of Fully Testable Multi-Level AND/ExOR Networks,Rolf Drechsler; Bernd Becker,Session D: Testability Aspects,rm1993.txt
 1,1993,paper,Testability of a Class of Multi-level Reed Muller Circuits,Gueesang Lee; M. Hwang; Mary Jane Irwin; Robert M. Owens,Session D: Testability Aspects,rm1993.txt
 1,1993,paper,Minimization of Parity-Checked Fault-Secure AND/EXOR Networks,M. Eggerstedt; N. Hendrich; K. von der Heide,Session D: Testability Aspects,rm1993.txt
@@ -45,8 +45,8 @@ edition,year,kind,title,people,session,programme
 2,1995,paper,An upper bound on the number of products in minimum ESOPs,Norio Koda; Tsutomu Sasao,Session 3: ESOP Minimization,rm1995.txt
 2,1995,paper,Application of ESOP minimization in machine learning and knowledge discovery,Marek A. Perkowski; Timothy Ross; Dave Gadd; Jeffrey A. Goldman; Ning Song,Session 3: ESOP Minimization,rm1995.txt
 2,1995,paper,ACEM: A minimization method for exclusive-OR sum of products expressions,Samuel E. Aborhey,Session 3: ESOP Minimization,rm1995.txt
-2,1995,paper,An efficient data structure for the minimization of EXOR sums,Jonathan M. Saul,Session 3: ESOP Minimization,rm1995.txt
-2,1995,session,Session 4: Decision Diagrams II,Jonathan M. Saul,,rm1995.txt
+2,1995,paper,An efficient data structure for the minimization of EXOR sums,Jonathan Saul,Session 3: ESOP Minimization,rm1995.txt
+2,1995,session,Session 4: Decision Diagrams II,Jonathan Saul,,rm1995.txt
 2,1995,paper,Efficient computation of the probability and Reed-Muller spectra of Boolean functions using edge-valued binary decision diagrams,Sarma B. K. Vrudhula; Yung-Te Lai; Massoud Pedram,Session 4: Decision Diagrams II,rm1995.txt
 2,1995,paper,On an arithmetic transform of Boolean functions,Jawahar Jain,Session 4: Decision Diagrams II,rm1995.txt
 2,1995,paper,Ternary decision diagrams to represent ringsum-of-products forms,Koichi Yasuoka,Session 4: Decision Diagrams II,rm1995.txt
@@ -57,7 +57,7 @@ edition,year,kind,title,people,session,programme
 2,1995,paper,Multi-level logic synthesis based on pseudo-Kronecker decision diagrams and logical transformation,Tsutomu Sasao; Hiraku Hamachi; Seiji Wada; Munehiro Matsuura,Session 5: Multi-level Logic Synthesis using EXORs,rm1995.txt
 2,1995,paper,Synthesis of multi-level circuits using EXOR-gates,Bernd Steinbach; A. Wereszczynski,Session 5: Multi-level Logic Synthesis using EXORs,rm1995.txt
 2,1995,paper,Multiple domain logic synthesis,Udo Kebschull; J. Bullmann; E. Schubert; W. Rosenstiel,Session 5: Multi-level Logic Synthesis using EXORs,rm1995.txt
-2,1995,paper,Unified decision diagrams: a representation for mixed AND-OR/EXOR combinational networks,Tomasz Kozlowski; Erik L. Dagless; Jonathan M. Saul,Session 5: Multi-level Logic Synthesis using EXORs,rm1995.txt
+2,1995,paper,Unified decision diagrams: a representation for mixed AND-OR/EXOR combinational networks,Tomasz Kozlowski; Erik L. Dagless; Jonathan Saul,Session 5: Multi-level Logic Synthesis using EXORs,rm1995.txt
 2,1995,paper,Minimization of switching functions for a multiple-level EXOR realization,Gopal Lakhani,Session 5: Multi-level Logic Synthesis using EXORs,rm1995.txt
 2,1995,session,Session 6: Complexity,Kiyoharu Hamaguchi,,rm1995.txt
 2,1995,paper,Note on the complexity of binary moment diagram representations,Reinhard Enders,Session 6: Complexity,rm1995.txt
@@ -90,39 +90,39 @@ edition,year,kind,title,people,session,programme
 3,1997,paper,New Fast Approach to Approximate ESOP Minimization for Incompletely Specified Multi-Output Functions,Ning Song; Marek A. Perkowski,,rm1997.txt
 3,1997,paper,Low Power Aspects of XOR based Circuit Design,Yibin Ye; Kaushik Roy; Rolf Drechsler,,rm1997.txt
 3,1997,paper,Lattice Diagrams Using Reed-Muller Logic,Marek A. Perkowski; Malgorzata Chrzanowska-Jeske; Yang Xu,,rm1997.txt
-3,1997,paper,Hardware Acceleration of Two-level ESOP Minimization Using CAMs,Jonathan M. Saul,,rm1997.txt
+3,1997,paper,Hardware Acceleration of Two-level ESOP Minimization Using CAMs,Jonathan Saul,,rm1997.txt
 3,1997,paper,"Two Hierarchies of Generalized Kronecker Trees, Forms, Decision Diagrams and Regular Layouts",Marek A. Perkowski; Lech Jozwiak; Rolf Drechsler,,rm1997.txt
 3,1997,paper,Universal and Robust Testing of Stuck-Open Faults in Reed-Muller Canonical CMOS Circuits,Debesh K. Das; S Chakraborty; Bhargab B. Bhattacharya,,rm1997.txt
 3,1997,session,Day 1 Posters,,,rm1997.txt
-3,1997,paper,Non-Abelian Groups in Optimization of Decision Diagrams Representations of Discrete Functions,Radomir S. Stanković,Day 1 Posters,rm1997.txt
-3,1997,paper,Reed-Muller Transform and Wavelets Theory: An Alternative Look at Reed-Muller Expansions,Radomir S. Stanković; Yasushi Endow,Day 1 Posters,rm1997.txt
-3,1997,paper,Test Set Generation for Functional Decision Diagram Circuits using Genetic Algorithm,A Bystrov; A.E.A. Almaini,Day 1 Posters,rm1997.txt
-3,1997,paper,A General Data Structure for XOR-Decomposition of Sets of Switching Functions,Bernd Steinbach; Christian Lang,Day 1 Posters,rm1997.txt
-3,1997,paper,Compact Testing of AND-EXOR Programmable Logic Arrays,Roustam Kh. Latypov,Day 1 Posters,rm1997.txt
-3,1997,paper,Complexity Measures for AND-EXOR Expressions,Tsutomu Sasao,Day 1 Posters,rm1997.txt
-3,1997,paper,Minimizing Polynomial Implementation of Weakly Specified Logic Functions and Systems,Arkadij Zakrevskij,Day 1 Posters,rm1997.txt
-3,1997,paper,The Complexity of Symmetric Functions in the Polynomial Forms,Julia Manstivoda; Nikolay Peryazev,Day 1 Posters,rm1997.txt
-3,1997,paper,Case Study: Manipulating EXOR-OBDDs by Means of Signatures,Christoph Meinel; Harald Sack,Day 1 Posters,rm1997.txt
-3,1997,paper,Compilation of Fast Manipulation Algorithms for K*BMDs,Stefan Horeth; Rolf Drechsler,Day 1 Posters,rm1997.txt
-3,1997,paper,Combinational Logic-Level Verification using Boolean Expression Diagrams,Henrik Hulgaard; Poul Williams; Henrik Andersen,Day 1 Posters,rm1997.txt
-3,1997,paper,A Heuristic Procedure for Finding AND-OR-XOR Expansions of Incompletely Specified Boolean Functions,Elena Dubrova; D. Michael Miller; Jon Muzio,Day 1 Posters,rm1997.txt
-3,1997,paper,A Canonical AND/EXOR Form that includes both the Generalized Reed-Muller Forms and Kronecker Reed-Muller Forms,Marek A. Perkowski; Lech Jozwiak; Rolf Drechsler,Day 1 Posters,rm1997.txt
-3,1997,paper,A Critique of Mixed Exclusive-/Inclusive-OR Logic Synthesis for the Xilinx XC6200 FPGA,Paul Metzgen; Jonathan M. Saul,Day 1 Posters,rm1997.txt
-3,1997,paper,"A New Linearly Independent, Zhegalkin Galois Field Reed-Muller Logic",Karen Dill; Konika Ganguly; Robert Safranek; Marek A. Perkowski,Day 1 Posters,rm1997.txt
+3,1997,poster,Non-Abelian Groups in Optimization of Decision Diagrams Representations of Discrete Functions,Radomir S. Stanković,Day 1 Posters,rm1997.txt
+3,1997,poster,Reed-Muller Transform and Wavelets Theory: An Alternative Look at Reed-Muller Expansions,Radomir S. Stanković; Yasushi Endow,Day 1 Posters,rm1997.txt
+3,1997,poster,Test Set Generation for Functional Decision Diagram Circuits using Genetic Algorithm,A Bystrov; A.E.A. Almaini,Day 1 Posters,rm1997.txt
+3,1997,poster,A General Data Structure for XOR-Decomposition of Sets of Switching Functions,Bernd Steinbach; Christian Lang,Day 1 Posters,rm1997.txt
+3,1997,poster,Compact Testing of AND-EXOR Programmable Logic Arrays,Roustam Kh. Latypov,Day 1 Posters,rm1997.txt
+3,1997,poster,Complexity Measures for AND-EXOR Expressions,Tsutomu Sasao,Day 1 Posters,rm1997.txt
+3,1997,poster,Minimizing Polynomial Implementation of Weakly Specified Logic Functions and Systems,Arkadij Zakrevskij,Day 1 Posters,rm1997.txt
+3,1997,poster,The Complexity of Symmetric Functions in the Polynomial Forms,Julia Manstivoda; Nikolay Peryazev,Day 1 Posters,rm1997.txt
+3,1997,poster,Case Study: Manipulating EXOR-OBDDs by Means of Signatures,Christoph Meinel; Harald Sack,Day 1 Posters,rm1997.txt
+3,1997,poster,Compilation of Fast Manipulation Algorithms for K*BMDs,Stefan Horeth; Rolf Drechsler,Day 1 Posters,rm1997.txt
+3,1997,poster,Combinational Logic-Level Verification using Boolean Expression Diagrams,Henrik Hulgaard; Poul Williams; Henrik Andersen,Day 1 Posters,rm1997.txt
+3,1997,poster,A Heuristic Procedure for Finding AND-OR-XOR Expansions of Incompletely Specified Boolean Functions,Elena Dubrova; Michael Miller; Jon Muzio,Day 1 Posters,rm1997.txt
+3,1997,poster,A Canonical AND/EXOR Form that includes both the Generalized Reed-Muller Forms and Kronecker Reed-Muller Forms,Marek A. Perkowski; Lech Jozwiak; Rolf Drechsler,Day 1 Posters,rm1997.txt
+3,1997,poster,A Critique of Mixed Exclusive-/Inclusive-OR Logic Synthesis for the Xilinx XC6200 FPGA,Paul Metzgen; Jonathan Saul,Day 1 Posters,rm1997.txt
+3,1997,poster,"A New Linearly Independent, Zhegalkin Galois Field Reed-Muller Logic",Karen Dill; Konika Ganguly; Robert Safranek; Marek A. Perkowski,Day 1 Posters,rm1997.txt
 3,1997,session,Panel,,,rm1997.txt
 3,1997,panel,Toward the future Reed-Muller Workshops,Tsutomu Sasao (moderator),Panel,rm1997.txt
 3,1997,session,Day 2 Posters,,,rm1997.txt
-3,1997,paper,Decision Diagrams for Discrete Functions Representations,Radomir S. Stanković,Day 2 Posters,rm1997.txt
-3,1997,paper,On Self-dual Complements of Fixed Polarity Reed-Muller 2-forms,Ken Fok; Malgorzata Marek-Sadowska; Simone Boehringer,Day 2 Posters,rm1997.txt
-3,1997,paper,Evolutionary Minimization of Generalized Reed-Muller Forms,Karen Dill; Marek A. Perkowski,Day 2 Posters,rm1997.txt
-3,1997,paper,Decomposition of Logical Functions in Reed-Muller Logic,Elena Zaitseva; D Popel,Day 2 Posters,rm1997.txt
-3,1997,paper,Parallel and Distributed Algorithms for Minimization of Incompletely Specified Logic Functions in Reed-Muller Domain,Svetlana N. Yanushkevich; Grzegorz Holowinski; Vlad P. Shmerko; Elena Zaitseva,Day 2 Posters,rm1997.txt
+3,1997,poster,Decision Diagrams for Discrete Functions Representations,Radomir S. Stanković,Day 2 Posters,rm1997.txt
+3,1997,poster,On Self-dual Complements of Fixed Polarity Reed-Muller 2-forms,Ken Fok; Malgorzata Marek-Sadowska; Simone Boehringer,Day 2 Posters,rm1997.txt
+3,1997,poster,Evolutionary Minimization of Generalized Reed-Muller Forms,Karen Dill; Marek A. Perkowski,Day 2 Posters,rm1997.txt
+3,1997,poster,Decomposition of Logical Functions in Reed-Muller Logic,Elena Zaitseva; D Popel,Day 2 Posters,rm1997.txt
+3,1997,poster,Parallel and Distributed Algorithms for Minimization of Incompletely Specified Logic Functions in Reed-Muller Domain,Svetlana N. Yanushkevich; Grzegorz Holowinski; Vlad P. Shmerko; Elena Zaitseva,Day 2 Posters,rm1997.txt
 4,1999,session,Session I,,,rm1999.txt
 4,1999,paper,"Two Families of Canonical And/Exor Forms that Include Exact Minimum ESOPs and All Canonical AND/EXOR Families, Respectively",Malgorzata Chrzanowska-Jeske; Marek A. Perkowski,Session I,rm1999.txt
-4,1999,paper,An EXOR Based Expand,Paul Metzgen; Jonathan M. Saul,Session I,rm1999.txt
-4,1999,paper,A Fast Algorithm for Three-Level AND-OR-XOR Minimization,Elena Dubrova; D. Michael Miller; Jon Muzio,Session I,rm1999.txt
+4,1999,paper,An EXOR Based Expand,Paul Metzgen; Jonathan Saul,Session I,rm1999.txt
+4,1999,paper,A Fast Algorithm for Three-Level AND-OR-XOR Minimization,Elena Dubrova; Michael Miller; Jon Muzio,Session I,rm1999.txt
 4,1999,session,Session II,,,rm1999.txt
-4,1999,paper,A Heuristic Decomposition Algorithm for AND-OR-EXOR Three-Level Minimization of Boolean Functions,Abusaleh Jabir; Jonathan M. Saul,Session II,rm1999.txt
+4,1999,paper,A Heuristic Decomposition Algorithm for AND-OR-EXOR Three-Level Minimization of Boolean Functions,Abusaleh Jabir; Jonathan Saul,Session II,rm1999.txt
 4,1999,paper,Rectangle Covering Factorization of ESOPs into Scan-Based Levelized Circuits with Universal Test Set,Ugur Kalay; Marek A. Perkowski; Douglas Hall; Shah Amran Shahjahan,Session II,rm1999.txt
 4,1999,paper,Term Trees in Application to an Effective and Efficient ATPG for AND-EXOR and AND-OR Circuits,Lech Jozwiak; Aleksander Ślusarczyk; Marek A. Perkowski,Session II,rm1999.txt
 4,1999,session,Session III,,,rm1999.txt
@@ -152,7 +152,7 @@ edition,year,kind,title,people,session,programme
 5,2001,paper,Minimization of BDDs Using Linear Transformation of Variables,A. V. Kolpakov; Roustam Kh. Latypov,Session 1 - Decision Diagrams,rm2001.txt
 5,2001,session,Session 2 - Decomposition and Function Analysis,,,rm2001.txt
 5,2001,paper,New Generalizations of Shannon Decomposition,Pawel Kerntopf,Session 2 - Decomposition and Function Analysis,rm2001.txt
-5,2001,paper,A General Decomposition for Reversible Logic,Marek A. Perkowski; Lech Jozwiak; Pawel Kerntopf; Alan Mishchenko; Anas Al-Rabadi; A. Coppola; A. Buller; Xiaoyu Song; M. Md. Mozammel Huq Azad Khan; Svetlana N. Yanushkevich; Vlad P. Shmerko; Malgorzata Chrzanowska-Jeske,Session 2 - Decomposition and Function Analysis,rm2001.txt
+5,2001,paper,A General Decomposition for Reversible Logic,Marek A. Perkowski; Lech Jozwiak; Pawel Kerntopf; Alan Mishchenko; Anas Al-Rabadi; A. Coppola; A. Buller; Xiaoyu Song; Mozammel H. A. Khan; Svetlana N. Yanushkevich; Vlad P. Shmerko; Malgorzata Chrzanowska-Jeske,Session 2 - Decomposition and Function Analysis,rm2001.txt
 5,2001,paper,Boolean Representations of Binary Time Series,D. Bochmann,Session 2 - Decomposition and Function Analysis,rm2001.txt
 5,2001,session,Session 3 - ESOP Minimization,,,rm2001.txt
 5,2001,paper,SNF: A Special Normal Form for ESOPs,Bernd Steinbach; Alan Mishchenko,Session 3 - ESOP Minimization,rm2001.txt
@@ -165,7 +165,7 @@ edition,year,kind,title,people,session,programme
 5,2001,paper,New Classes of Multi-valued Reversible Decompositions for Three-Dimensional Layout,Anas Al-Rabadi; Marek A. Perkowski,Session 4 - Layout and Physical Design,rm2001.txt
 5,2001,session,Session 5 - Spectral Methods,,,rm2001.txt
 5,2001,paper,Relating Arithmetic and Walsh Spectra for Verification by Implicit Error Modeling,Katarzyna Radecka; Zeljko Zilic,Session 5 - Spectral Methods,rm2001.txt
-5,2001,paper,"Transformations Amongst the Walsh, Haar, Arithmetic and Reed-Muller Spectral Domains",Mitchell A. Thornton; D. Michael Miller; Rolf Drechsler,Session 5 - Spectral Methods,rm2001.txt
+5,2001,paper,"Transformations Amongst the Walsh, Haar, Arithmetic and Reed-Muller Spectral Domains",Mitchell A. Thornton; Michael Miller; Rolf Drechsler,Session 5 - Spectral Methods,rm2001.txt
 5,2001,paper,Families of New Multi-valued Reed-Muller-based Spectral Transforms,Anas Al-Rabadi; Marek A. Perkowski,Session 5 - Spectral Methods,rm2001.txt
 5,2001,session,Session 7 - Synthesis and Testing,,,rm2001.txt
 5,2001,paper,An Algorithm for Detecting XOR-Type Logic,Elena Dubrova; Tomas Bengtsson,Session 7 - Synthesis and Testing,rm2001.txt
@@ -177,25 +177,25 @@ edition,year,kind,title,people,session,programme
 6,2003,paper,Towards a General Novel Exact ESOP Minimization Methodology,S. Stergios; G. Papakonstantinou,Session 1,rm2003.txt
 6,2003,paper,An Algorithm for Optimal Presentation of a Partial Boolean Function as a MOD2 sum of products,G. R. Pogosyan; I. G. Rosenberg,Session 1,rm2003.txt
 6,2003,session,Session 2,,,rm2003.txt
-6,2003,paper,Application of Group Theory to Optimization Problems in Logic Design,Radomir S. Stanković; Jaakko T. Astola,Session 2,rm2003.txt
-6,2003,paper,Logic Synthesis with Cascades of New Reversible Gate Families,M. Md. Mozammel Huq Azad Khan; Marek A. Perkowski,Session 2,rm2003.txt
-6,2003,paper,Spectral Techniques for Reversible Logic Synthesis,D. Michael Miller; Gerhard W. Dueck,Session 2,rm2003.txt
+6,2003,paper,Application of Group Theory to Optimization Problems in Logic Design,Radomir S. Stanković; Jaakko Astola,Session 2,rm2003.txt
+6,2003,paper,Logic Synthesis with Cascades of New Reversible Gate Families,Mozammel H. A. Khan; Marek A. Perkowski,Session 2,rm2003.txt
+6,2003,paper,Spectral Techniques for Reversible Logic Synthesis,Michael Miller; Gerhard W. Dueck,Session 2,rm2003.txt
 6,2003,session,Session 3,,,rm2003.txt
 6,2003,paper,"BDDs, Horn Clauses and Resolution",Mohammad GhasemZadeh; Christoph Meinel,Session 3,rm2003.txt
 6,2003,paper,Minimizing AND-EXOR Expressions of Some Benchmark Functions,Takashi Hirayama; T. Sato; Yasuaki Nishitani,Session 3,rm2003.txt
-6,2003,paper,Construction of Compact Word-Level Representations of Multiple-output Switching Functions by Wavelet Packets,Radomir S. Stanković; K. Egiazarian; Milena Stanković; Jaakko T. Astola,Session 3,rm2003.txt
+6,2003,paper,Construction of Compact Word-Level Representations of Multiple-output Switching Functions by Wavelet Packets,Radomir S. Stanković; K. Egiazarian; Milena Stanković; Jaakko Astola,Session 3,rm2003.txt
 6,2003,paper,Fault Diagnosis for RAMS using WALSH Spectrum,A. Iseno; Yukihiro Iguchi; Tsutomu Sasao,Session 3,rm2003.txt
 6,2003,session,Session 4 (Posters),,,rm2003.txt
-6,2003,paper,Multiplex Decomposition of Boolean Function of its Section Expansion,Y. Pottosin; E. Shestakov; V. Tomashev,Session 4 (Posters),rm2003.txt
-6,2003,paper,Computing with Cellular Automata,I. Jaganjac,Session 4 (Posters),rm2003.txt
-6,2003,paper,Reversible Logic Synthesis Using Iterativ Symmetry Indices Decomposition,Anas Al-Rabadi,Session 4 (Posters),rm2003.txt
-6,2003,paper,Emulating XOR-BDDs with Conjunction Equivalence Diagrams,G. Fyffe,Session 4 (Posters),rm2003.txt
+6,2003,poster,Multiplex Decomposition of Boolean Function of its Section Expansion,Y. Pottosin; E. Shestakov; V. Tomashev,Session 4 (Posters),rm2003.txt
+6,2003,poster,Computing with Cellular Automata,I. Jaganjac,Session 4 (Posters),rm2003.txt
+6,2003,poster,Reversible Logic Synthesis Using Iterativ Symmetry Indices Decomposition,Anas Al-Rabadi,Session 4 (Posters),rm2003.txt
+6,2003,poster,Emulating XOR-BDDs with Conjunction Equivalence Diagrams,G. Fyffe,Session 4 (Posters),rm2003.txt
 6,2003,session,Session 5,,,rm2003.txt
 6,2003,paper,Totally Self-checking 1-out-of-n Checker with Applocation to Fault Tolerant Design,J. Mathew; Elena Dubrova,Session 5,rm2003.txt
 6,2003,paper,Well-Structured Graph-Driven Parity-FBBDs,Matthias Homeister,Session 5,rm2003.txt
 6,2003,paper,Variable Reordering von Parity-OBDDs,Christoph Meinel; Harald Sack,Session 5,rm2003.txt
 6,2003,session,Session 6,,,rm2003.txt
-6,2003,paper,Multi-Output ESOP Synthesis with Cascades of New Reversible Gate Family,M. Md. Mozammel Huq Azad Khan; Marek A. Perkowski,Session 6,rm2003.txt
+6,2003,paper,Multi-Output ESOP Synthesis with Cascades of New Reversible Gate Family,Mozammel H. A. Khan; Marek A. Perkowski,Session 6,rm2003.txt
 6,2003,paper,Reversible Function Synthesis with Minimum Garbage Outputs,Gerhard W. Dueck; Dmitri Maslov,Session 6,rm2003.txt
 6,2003,paper,Garbage in Reversible Designs of Multiple Output Functions,Dmitri Maslov; Gerhard W. Dueck,Session 6,rm2003.txt
 6,2003,session,Session 7/8,,,rm2003.txt
@@ -208,8 +208,8 @@ edition,year,kind,title,people,session,programme
 7,2005,session,Session 2,,,rm2005.txt
 7,2005,paper,Improving Template Matching for Minimizing Reversible Toffoli Cascades,Nathan Scott; Gerhard W. Dueck; Dmitri Maslov,Session 2,rm2005.txt
 7,2005,paper,Quantum Ordered Binary Decision Diagrams with Repeated Tests,Matthias Homeister; Stephan Waack,Session 2,rm2005.txt
-7,2005,paper,Quantum Realization of Ternary Parallel Adder/Subtractor with Look-Ahead Carry,M. Md. Mozammel Huq Azad Khan; Marek A. Perkowski,Session 2,rm2005.txt
-7,2005,paper,Quantum Realization of Ternary Encoder and Decoder,M. Md. Mozammel Huq Azad Khan; Marek A. Perkowski,Session 2,rm2005.txt
+7,2005,paper,Quantum Realization of Ternary Parallel Adder/Subtractor with Look-Ahead Carry,Mozammel H. A. Khan; Marek A. Perkowski,Session 2,rm2005.txt
+7,2005,paper,Quantum Realization of Ternary Encoder and Decoder,Mozammel H. A. Khan; Marek A. Perkowski,Session 2,rm2005.txt
 7,2005,session,Session 3,,,rm2005.txt
 7,2005,paper,Splitting Versus Unfolding,Mohammad GhasemZadeh; Christoph Meinel,Session 3,rm2005.txt
 7,2005,paper,Parallelized Implementation of Reachability Analysis Using Partitioned-ROBDDs on PC-cluster,Yoshihisa Kojima; Kenshu Seto; Satoshi Komatsu; Masahiro Fujita,Session 3,rm2005.txt
@@ -221,8 +221,8 @@ edition,year,kind,title,people,session,programme
 7,2005,session,Session 5: Invited talk 2,,,rm2005.txt
 7,2005,invited,Molecular Computation Using Hairpins and Secondary Structures of DNA,Masami Hagiya,Session 5: Invited talk 2,rm2005.txt
 7,2005,session,Session 6,,,rm2005.txt
-7,2005,paper,Evolutionary Algorithm Based Synthesis of Multi-output Ternary Reversible Circuits Using Quantum Cascades,Md. Mujibur Rahman Khan; M. Md. Mozammel Huq Azad Khan; Md. Mostofa Akbar,Session 6,rm2005.txt
-7,2005,paper,Reed-Muller Spectra Based Synthesis of Reversible Circuits Using a Quantum Cost Metric,Dmitri Maslov; D. Michael Miller,Session 6,rm2005.txt
+7,2005,paper,Evolutionary Algorithm Based Synthesis of Multi-output Ternary Reversible Circuits Using Quantum Cascades,Md. Mujibur Rahman Khan; Mozammel H. A. Khan; Md. Mostofa Akbar,Session 6,rm2005.txt
+7,2005,paper,Reed-Muller Spectra Based Synthesis of Reversible Circuits Using a Quantum Cost Metric,Dmitri Maslov; Michael Miller,Session 6,rm2005.txt
 7,2005,paper,On Realization of 3-qubit Reversible Circuits with the minimum number of non-linear gates,Guowu Yang; Xiaoyu Song; William N. N. Hung; Marek A. Perkowski,Session 6,rm2005.txt
 7,2005,paper,Minimal Universal Library for n x n Reversible Circuits,Guowu Yang; Xiaoyu Song; Marek A. Perkowski; William N. N. Hung,Session 6,rm2005.txt
 7,2005,session,Session 7,,,rm2005.txt
@@ -234,10 +234,10 @@ edition,year,kind,title,people,session,programme
 7,2005,paper,Quantum Circuit Layout,Vijaya S. Shivgand; Akashdeep Aulakh; Marek A. Perkowski,Session 8,rm2005.txt
 7,2005,paper,Double Fixed-Polarity Reed-Muller (DFPRM) Design with universal test set of lower length,Hafizur Rahaman; Debesh K. Das,Session 8,rm2005.txt
 7,2005,session,Poster Session,,,rm2005.txt
-7,2005,paper,Word-Level Expressions with Matrix-Valued Coefficients for the Representation of Discrete Functions,Radomir S. Stanković; Jaakko T. Astola; Claudio Moraga,Poster Session,rm2005.txt
+7,2005,poster,Word-Level Expressions with Matrix-Valued Coefficients for the Representation of Discrete Functions,Radomir S. Stanković; Jaakko Astola; Claudio Moraga,Poster Session,rm2005.txt
 8,2007,session,Session A,,,rm2007.txt
 8,2007,paper,Building Free Binary Decision Diagrams Using SAT Solvers,Robert Wille; Gorschwin Fey; Rolf Drechsler,Session A,rm2007.txt
-8,2007,paper,Remarks on the Complexity of Arithmetic Representations of Elementary Functions for Circuit Design,Radomir S. Stanković; Jaakko T. Astola,Session A,rm2007.txt
+8,2007,paper,Remarks on the Complexity of Arithmetic Representations of Elementary Functions for Circuit Design,Radomir S. Stanković; Jaakko Astola,Session A,rm2007.txt
 8,2007,paper,Most Complex Boolean Functions,Bernd Steinbach,Session A,rm2007.txt
 8,2007,session,Session B,,,rm2007.txt
 8,2007,paper,Characterization of Some Forms of Symmetry of Boolean Functions in the Reed Muller Spectral Domain,Claudio Moraga; Radomir S. Stanković,Session B,rm2007.txt
@@ -251,7 +251,7 @@ edition,year,kind,title,people,session,programme
 8,2007,session,Session D,,,rm2007.txt
 8,2007,paper,Search for Universal Ternary Quantum Gate Sets with Exact Minimum Costs,Normen Giesecke; Dong Hwa Kim; Sazzad Hossain; Marek A. Perkowski,Session D,rm2007.txt
 8,2007,paper,Quantum Behaviors: Synthesis and Measurement,Martin Lukac; Normen Giesecke; Sazzad Hossain; Marek A. Perkowski; Dong Hwa Kim,Session D,rm2007.txt
-8,2007,paper,Quantum Logic Circuit Simulation Based on the QMDD Data Structure,David Goodman; Mitchell A. Thornton; David Y. Feinstein; D. Michael Miller,Session D,rm2007.txt
+8,2007,paper,Quantum Logic Circuit Simulation Based on the QMDD Data Structure,David Goodman; Mitchell A. Thornton; David Y. Feinstein; Michael Miller,Session D,rm2007.txt
 9,2009,session,Opening+Special,Tsutomu Sasao,,rm2009.txt
 9,2009,invited,History of research on switching theory in Japan: On the contributions of Akira Nakashima,A. Yamada,Opening+Special,rm2009.txt
 9,2009,session,Transform,Jon T. Butler,,rm2009.txt
@@ -259,15 +259,15 @@ edition,year,kind,title,people,session,programme
 9,2009,session,Decision Diagrams,Tsutomu Sasao,,rm2009.txt
 9,2009,paper,Recent results on BDD based large-scale data processing for knowledge discovery,Shin-Ichi Minato,Decision Diagrams,rm2009.txt
 9,2009,paper,Modularity in word-level decision diagrams,B. Alizadeh; Masahiro Fujita,Decision Diagrams,rm2009.txt
-9,2009,paper,Remarks on the representation of prototype functions in LP classifications by Walsh decision diagrams,Radomir S. Stanković; S. Stankovic; Jaakko T. Astola,Decision Diagrams,rm2009.txt
+9,2009,paper,Remarks on the representation of prototype functions in LP classifications by Walsh decision diagrams,Radomir S. Stanković; S. Stankovic; Jaakko Astola,Decision Diagrams,rm2009.txt
 9,2009,session,Reversible logic 1,Gerhard W. Dueck,,rm2009.txt
 9,2009,paper,Toffoli gate cascade generation using ESOP minimization and QMDD based swapping,Jackie Rice; K. Fazel; K. Kent; Mitchell A. Thornton,Reversible logic 1,rm2009.txt
 9,2009,paper,Search space reduction for reversible logic synthesis by evaluating lower bounds,Takashi Hirayama; H. Higashiohno; Yasuaki Nishitani,Reversible logic 1,rm2009.txt
 9,2009,session,Reversible logic 2,Claudio Moraga,,rm2009.txt
 9,2009,paper,Synthesizing reversible logic: An overview,Robert Wille; Rolf Drechsler,Reversible logic 2,rm2009.txt
-9,2009,paper,Synthesizing reversible circuits from irreversible specifications using Reed-Muller spectral techniques,D. Michael Miller; Gerhard W. Dueck; Robert Wille,Reversible logic 2,rm2009.txt
+9,2009,paper,Synthesizing reversible circuits from irreversible specifications using Reed-Muller spectral techniques,Michael Miller; Gerhard W. Dueck; Robert Wille,Reversible logic 2,rm2009.txt
 9,2009,paper,Adaptive equivalence-checking for quantum circuits,Shigeru Yamashita; I. Markov,Reversible logic 2,rm2009.txt
-9,2009,session,EXOR,D. Michael Miller,,rm2009.txt
+9,2009,session,EXOR,Michael Miller,,rm2009.txt
 9,2009,paper,The Boolean differential calculas- Introduction and examples,Bernd Steinbach; Christian Posthoff,EXOR,rm2009.txt
 9,2009,paper,On the use of transeunt triangles to synthesize fixed-polarity Reed-Muller expansions of functions,Jon T. Butler; Gerhard W. Dueck; Svetlana N. Yanushkevich; Vlad P. Shmerko,EXOR,rm2009.txt
 9,2009,paper,Logic functions for cryptography- A Tutorial,Jon T. Butler; Tsutomu Sasao,EXOR,rm2009.txt
@@ -289,8 +289,8 @@ edition,year,kind,title,people,session,programme
 10,2011,paper,Online Testable Ternary Reversible Circuit,M. R. Rahman; Jackie Rice,Reversible Logic,rm2011.txt
 10,2011,session,Cryptographic Boolean Functions & DDs,,,rm2011.txt
 10,2011,paper,Classification and Generation of Bent Functions,Bernd Steinbach; Christian Posthoff,Cryptographic Boolean Functions & DDs,rm2011.txt
-10,2011,paper,Representation of Resilient Boolean Functions Using Binary Decision Diagrams,S. Stankovic; Jaakko T. Astola,Cryptographic Boolean Functions & DDs,rm2011.txt
-10,2011,paper,Remarks on Different Decision Diagrams,Radomir S. Stanković; R. Ubar; Jaakko T. Astola,Cryptographic Boolean Functions & DDs,rm2011.txt
+10,2011,paper,Representation of Resilient Boolean Functions Using Binary Decision Diagrams,S. Stankovic; Jaakko Astola,Cryptographic Boolean Functions & DDs,rm2011.txt
+10,2011,paper,Remarks on Different Decision Diagrams,Radomir S. Stanković; R. Ubar; Jaakko Astola,Cryptographic Boolean Functions & DDs,rm2011.txt
 10,2011,paper,Linear Algorithms for Testing Superpositional Graphs,A. Peder; H. Nestra; J. Raik; M. Tombak; R. Ubar,Cryptographic Boolean Functions & DDs,rm2011.txt
 10,2011,session,Quantum & Probabilistic,,,rm2011.txt
 10,2011,paper,Mixed Polarity Reed Muller expressions for Quantum Computing Circuits,Claudio Moraga,Quantum & Probabilistic,rm2011.txt
@@ -309,21 +309,21 @@ edition,year,kind,title,people,session,programme
 11,2013,paper,Efficient regular expression matching method using ZBDDs,Shinobu Nagayama,Session 4,rm2013.txt
 11,2013,paper,On multiple-valued hyper-bent functions,Claudio Moraga; Milena Stanković; Radomir S. Stanković; Suzana Stojković,Session 4,rm2013.txt
 11,2013,session,Session 5 (posters),Claudio Moraga,,rm2013.txt
-11,2013,paper,Mission planning analysis using decision diagrams,T. Manikas; Mitchell A. Thornton; F. Chang,Session 5 (posters),rm2013.txt
-11,2013,paper,Combinatorial computing – One object per clock,Jon T. Butler; Tsutomu Sasao,Session 5 (posters),rm2013.txt
-11,2013,paper,Template matching in quantum circuits optimization,M. R. Rahman; Gerhard W. Dueck,Session 5 (posters),rm2013.txt
-11,2013,paper,Variable reduction of index generation functions in Walsh-Hadamard domain,Milena Stanković; Radomir S. Stanković,Session 5 (posters),rm2013.txt
-11,2013,paper,Generalized multiple-valued swivel gate,M. Hawash; Marek A. Perkowski,Session 5 (posters),rm2013.txt
-11,2013,paper,Synthesis of incompletely specified logic functions with memristor-realized material implication gates,A. Raghuvanshi; Marek A. Perkowski,Session 5 (posters),rm2013.txt
+11,2013,poster,Mission planning analysis using decision diagrams,T. Manikas; Mitchell A. Thornton; F. Chang,Session 5 (posters),rm2013.txt
+11,2013,poster,Combinatorial computing – One object per clock,Jon T. Butler; Tsutomu Sasao,Session 5 (posters),rm2013.txt
+11,2013,poster,Template matching in quantum circuits optimization,M. R. Rahman; Gerhard W. Dueck,Session 5 (posters),rm2013.txt
+11,2013,poster,Variable reduction of index generation functions in Walsh-Hadamard domain,Milena Stanković; Radomir S. Stanković,Session 5 (posters),rm2013.txt
+11,2013,poster,Generalized multiple-valued swivel gate,M. Hawash; Marek A. Perkowski,Session 5 (posters),rm2013.txt
+11,2013,poster,Synthesis of incompletely specified logic functions with memristor-realized material implication gates,A. Raghuvanshi; Marek A. Perkowski,Session 5 (posters),rm2013.txt
 11,2013,session,Session 6,Pawel Kerntopf,,rm2013.txt
-11,2013,paper,"Pascal matrices, Reed-Muller expressions and Reed-Muller error correcting codes",Radomir S. Stanković; Jaakko T. Astola; Claudio Moraga,Session 6,rm2013.txt
+11,2013,paper,"Pascal matrices, Reed-Muller expressions and Reed-Muller error correcting codes",Radomir S. Stanković; Jaakko Astola; Claudio Moraga,Session 6,rm2013.txt
 11,2013,paper,Derivative operations for lattices of Boolean functions,Bernd Steinbach; Christian Posthoff,Session 6,rm2013.txt
 11,2013,paper,An improved reversible circuit synthesis approach using clustering of ESOP cubes,K. Datta; G. Rathi; I. Sengupta; Hafizur Rahaman,Session 6,rm2013.txt
 11,2013,session,Session 7: Future of the workshop,Tsutomu Sasao,,rm2013.txt
 12,2015,invited,The Boolean Differential Calculus - a Compact Introduction and Selected Applications,Bernd Steinbach,,rm2015.txt
-12,2015,paper,Self-Inverse Functions and Palindromic Circuits,Mathias Soeken; Michael Kirkedal Thomsen; Gerhard W. Dueck; D. Michael Miller,,rm2015.txt
+12,2015,paper,Self-Inverse Functions and Palindromic Circuits,Mathias Soeken; Michael Kirkedal Thomsen; Gerhard W. Dueck; Michael Miller,,rm2015.txt
 12,2015,paper,On the Sizes of Reduced Covering Tables for Incompletely Specified Index Generation Functions,Tsutomu Sasao,,rm2015.txt
-12,2015,paper,Contributions of Yasuo Komamiya to Switching Theory,Radomir S. Stanković; Tsutomu Sasao; Jaakko T. Astola,,rm2015.txt
+12,2015,paper,Contributions of Yasuo Komamiya to Switching Theory,Radomir S. Stanković; Tsutomu Sasao; Jaakko Astola,,rm2015.txt
 12,2015,invited,Generalized Equivalence Checking Problems for Reverse Engineering,Mathias Soeken,,rm2015.txt
 12,2015,paper,Vectorial Bi-Decompositions of Logic Functions,Bernd Steinbach,,rm2015.txt
 12,2015,paper,"Quo Vadis, Reversible Circuit Design? Towards Scaling Design and Synthesis of Reversible Circuits",Eleonora Schoenborn; Robert Wille; Rolf Drechsler,,rm2015.txt
@@ -332,7 +332,7 @@ edition,year,kind,title,people,session,programme
 13,2017,session,Session 1,Tsutomu Sasao,,rm2017.txt
 13,2017,paper,Compact XOR-Bi-Decomposition for Generalized Lattices of Boolean Functions,Bernd Steinbach; Christian Posthoff,Session 1,rm2017.txt
 13,2017,paper,Enumeration and Coding Methods for a Class of Permutations and Reversible Logic Gates,Costas Karanikas; Nikolaos Atreas,Session 1,rm2017.txt
-13,2017,paper,On the Computation of Reed-Muller Spectra for Cryptography and Switching Theory Applications,Mitchell A. Thornton; D. Michael Miller,Session 1,rm2017.txt
+13,2017,paper,On the Computation of Reed-Muller Spectra for Cryptography and Switching Theory Applications,Mitchell A. Thornton; Michael Miller,Session 1,rm2017.txt
 13,2017,session,Session 2,Gerhard W. Dueck,,rm2017.txt
 13,2017,paper,Subsets of Boolean Bent Functions in the Spectral Reed-Muller Domain,Miloš Radmanović; Radomir S. Stanković,Session 2,rm2017.txt
 13,2017,paper,Boolean Function Classification with δ-swaps,Mathias Soeken; Ina Kodrasi; Giovanni De Micheli,Session 2,rm2017.txt
@@ -344,15 +344,15 @@ edition,year,kind,title,people,session,programme
 13,2017,session,Session 4,Mathias Soeken,,rm2017.txt
 13,2017,paper,Optimal Multiple-Control Toffoli Circuits of Reversible Adder-Subtractors and Reduced Quantum Gate Realization,Md. Belayet Ali; Takashi Hirayama; Katsuhisa Yamanaka; Yasuaki Nishitani,Session 4,rm2017.txt
 13,2017,paper,An Analytic Sifting Approach to Optimization of LNN Reversible Circuits,Martin Lukac; Pawel Kerntopf; Michitaka Kameyama,Session 4,rm2017.txt
-13,2017,session,"Plenary Session: Reed-Muller - Past, Present and Future",D. Michael Miller,,rm2017.txt
-13,2017,paper,Early Work in Switching Theory and Logic Design of the Gavrilov School in the Former Soviet Union,Anatoly A. Shalyto; Radomir S. Stanković; Jaakko T. Astola; Alexander V. Strukov,"Plenary Session: Reed-Muller - Past, Present and Future",rm2017.txt
+13,2017,session,"Plenary Session: Reed-Muller - Past, Present and Future",Michael Miller,,rm2017.txt
+13,2017,paper,Early Work in Switching Theory and Logic Design of the Gavrilov School in the Former Soviet Union,Anatoly A. Shalyto; Radomir S. Stanković; Jaakko Astola; Alexander V. Strukov,"Plenary Session: Reed-Muller - Past, Present and Future",rm2017.txt
 13,2017,paper,A Selected Bibliography on Reed-Muller Representations and Related Topics,Radomir S. Stanković; Dragan Janković,"Plenary Session: Reed-Muller - Past, Present and Future",rm2017.txt
 14,2019,session,Invited Address 1,,,rm2019.txt
 14,2019,invited,Stochastic Computing: Tutorial Introduction and Future Prospects,Vincent Gaudet,Invited Address 1,rm2019.txt
 14,2019,session,Session I,,,rm2019.txt
 14,2019,paper,Enumerative Analysis of Asymmetric Functions,Jon T. Butler; Tsutomu Sasao,Session I,rm2019.txt
 14,2019,paper,"Bent functions, Bent Permutations and a Variety of Methods to Construct Them",Costas Karanikas; Nikolaos Atreas; Radomir S. Stanković,Session I,rm2019.txt
-14,2019,paper,A Hybrid Spectral Method for Checking Boolean Function Equivalence,Mathias Soeken; Eleonora Testa; D. Michael Miller,Session I,rm2019.txt
+14,2019,paper,A Hybrid Spectral Method for Checking Boolean Function Equivalence,Mathias Soeken; Eleonora Testa; Michael Miller,Session I,rm2019.txt
 14,2019,session,Invited Address 2,,,rm2019.txt
 14,2019,invited,A Quarter Century of EXOR Logic Synthesis: Memoir,Tsutomu Sasao,Invited Address 2,rm2019.txt
 14,2019,session,Session II,,,rm2019.txt
@@ -366,27 +366,27 @@ edition,year,kind,title,people,session,programme
 15,2021,paper,Polynomial Formal Verification of Area-efficient and Fast Adders,Alireza Mahzoon; Rolf Drechsler,Session II,rm2021.txt
 15,2021,paper,Analysis of Quantum Circuits with Boolean Inputs using the XBOOLE Monitor XBM 2,Bernd Steinbach; Martin Lukac,Session II,rm2021.txt
 15,2021,paper,Further Results on Ternary Functions with Bent Reed-Muller-Fourier Spectra,Claudio Moraga; Radomir S. Stanković; Milena Stanković,Session II,rm2021.txt
-15,2021,paper,Experiments Toward Determining Distances of Quadratic Ternary Bent Functions Constructed by FFT-like Permutation Matrices,Radomir S. Stanković; Milena Stanković; Claudio Moraga; Jaakko T. Astola,Session II,rm2021.txt
+15,2021,paper,Experiments Toward Determining Distances of Quadratic Ternary Bent Functions Constructed by FFT-like Permutation Matrices,Radomir S. Stanković; Milena Stanković; Claudio Moraga; Jaakko Astola,Session II,rm2021.txt
 15,2021,session,Session III,,,rm2021.txt
 15,2021,paper,Fast Literal Transformations for Symmetric Functions,Tsutomu Sasao; Jon T. Butler,Session III,rm2021.txt
 15,2021,paper,An Improved SAT-based ESOP Minimizer: A List of Minimal ESOPs for 8-Variable Symmetric Functions,Tomoyuki Fujita; Tsutomu Sasao; Yukihiro Iguchi,Session III,rm2021.txt
-15,2021,paper,ANF Computation of Cryptographic Switching Functions using a Netlist Representation,David K. Houngninou; D. Michael Miller; Mitchell A. Thornton,Session III,rm2021.txt
+15,2021,paper,ANF Computation of Cryptographic Switching Functions using a Netlist Representation,David K. Houngninou; Michael Miller; Mitchell A. Thornton,Session III,rm2021.txt
 16,2023,session,Session 1,Tsutomu Sasao,,rm2023.txt
 16,2023,paper,A Side-Channel Attack on CRYSTALS-Kyber Using Single Ciphertext per Module Rank,Ruize Wang; Elena Dubrova,Session 1,rm2023.txt
 16,2023,paper,Polynomial Formal Verification of Adder Circuits Using Answer Set Programming,Mohamed Nadeem; Jan Kleinekathöfer; Rolf Drechsler,Session 1,rm2023.txt
 16,2023,paper,Polynomial Formal Verification of KFDD Circuits,Martha Schnieber; Rolf Drechsler,Session 1,rm2023.txt
 16,2023,paper,Enumeration of Symmetric Boolean Functions by Sensitivity,Jon T. Butler; Tsutomu Sasao; Shinobu Nagayama,Session 1,rm2023.txt
-16,2023,session,Session 2,D. Michael Miller,,rm2023.txt
+16,2023,session,Session 2,Michael Miller,,rm2023.txt
 16,2023,paper,Area Minimization Using Decision Diagrams Without Constructing Them,Kristina Cherevko; Alan Mishchenko,Session 2,rm2023.txt
-16,2023,paper,A Note on the Haar Spectra of Bent Functions,Radomir S. Stanković; Milena Stanković; Claudio Moraga; Jaakko T. Astola,Session 2,rm2023.txt
+16,2023,paper,A Note on the Haar Spectra of Bent Functions,Radomir S. Stanković; Milena Stanković; Claudio Moraga; Jaakko Astola,Session 2,rm2023.txt
 16,2023,paper,On a case of Family Resemblance of Reed-Muller and Reed-Muller-Fourier Transforms,Claudio Moraga; Radomir S. Stanković; Milena Stanković,Session 2,rm2023.txt
 16,2023,paper,X (mod 2^k − 1) calculation based on Reed-Muller expansions of symmetric Boolean functions,Danila Gorodecky,Session 2,rm2023.txt
 16,2023,session,Session 3,Mitchell A. Thornton,,rm2023.txt
 16,2023,paper,Circuit Division based on the Orientation of CNOT Gates for NNA-Compliant Circuit Synthesis by Steiner-Gauss Elimination,Huan Yu; Zhengton Han; Zanhe Qi; Shigeru Yamashita,Session 3,rm2023.txt
-16,2023,paper,A Study of Extending Transformation-based Synthesis to Incompletely-specified Functions,D. Michael Miller; Mitchell A. Thornton,Session 3,rm2023.txt
+16,2023,paper,A Study of Extending Transformation-based Synthesis to Incompletely-specified Functions,Michael Miller; Mitchell A. Thornton,Session 3,rm2023.txt
 17,2025,session,Session 1: Discrete Functions and Decision Diagrams,Shinobu Nagayama,,rm2025.txt
 17,2025,paper,On Ternary Rotation Symmetric Bent Functions,Claudio Moraga; Milena Stanković; Radomir S. Stanković,Session 1: Discrete Functions and Decision Diagrams,rm2025.txt
-17,2025,paper,Haar Spectra of Binary Bent Functions,Radomir S. Stanković; Milena Stanković; Claudio Moraga; Jaakko T. Astola,Session 1: Discrete Functions and Decision Diagrams,rm2025.txt
+17,2025,paper,Haar Spectra of Binary Bent Functions,Radomir S. Stanković; Milena Stanković; Claudio Moraga; Jaakko Astola,Session 1: Discrete Functions and Decision Diagrams,rm2025.txt
 17,2025,paper,A Novel Minimization Method for Sentential Decision Diagrams,Joseph Clark; Himanshu Thapliyal,Session 1: Discrete Functions and Decision Diagrams,rm2025.txt
 17,2025,session,Invited Address,Mitchell A. Thornton,,rm2025.txt
 17,2025,invited,"Imprecise Computing, Machine Learning, and Cyber-Physical Systems",Zeljko Zilic,Invited Address,rm2025.txt

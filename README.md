@@ -21,7 +21,8 @@ Type a name or a word of a title in the search box.
 | | |
 |---|---|
 | Workshops with a programme | 17 of 17 (RM 1993 to 2025) |
-| Papers | 286 |
+| Papers | 255 |
+| Posters (poster sessions; counted apart from papers) | 31 |
 | Invited talks, tutorials, keynotes and panels | 17 |
 | Authors of papers | 293 |
 | Speakers and session chairs without a paper | 6 |
